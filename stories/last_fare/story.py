@@ -430,11 +430,11 @@ def build():
     def choice_fn(c, lt, t):
         sets.overhead_set(c, t, cam26, dict(fork=True))
         fx.darken(c, 0.35 * clamp((t - t_cards) * 2))
-        ui.section_title(c, t, a26 + 0.1, END + 5, "WHAT DO YOU DO?", y=980, size=84)
+        ui.section_title(c, t, a26 + 0.1, END + 5, "WHAT DO YOU DO?", y=560, size=84)
         ui.decision_cards(c, t, t_cards, dict(label="DRIVE", sub="FINISH THE RIDE\nKEEP THE $50K", col="#1fa596", icon="wheel"),
-                          dict(label="STOP", sub="PULL INTO\nTHE STATION", col="#e8385f", icon="badge"), y=1090)
+                          dict(label="STOP", sub="PULL INTO\nTHE STATION", col="#e8385f", icon="badge"), y=650, w=380, h=450, x0=80, gap=40)
         if t > s("cta"):
-            ui.label_pill(c, "COMMENT  DRIVE  OR  STOP", W / 2, 1650, a=clamp((t - s("cta")) * 4), bg="#ff3d7f", size=34)
+            ui.label_pill(c, "COMMENT  DRIVE  OR  STOP", W / 2, 1210, a=clamp((t - s("cta")) * 4), bg="#ff3d7f", size=34)
 
     add("choice", a26, END, choice_fn, tin=("zoom", 0.4),
         cues=[(a26, "whoosh", 0.7), (t_cards, "pop", 0.8), (t_cards + 0.18, "pop", 0.8), (s("cta"), "click", 0.8), (END - 2.2, "final_hit", 0.9)])
@@ -472,7 +472,7 @@ def build():
                 hud_a = 0
         hud.draw(c, t, hud_a)
         ui.fiction_tag(c, clamp((t - 0.4) * 3))
-        ui.captions(c, t, chunks, y=ui.CAPTION_Y if t < a26 else 1820)
+        ui.captions(c, t, chunks, y=ui.CAPTION_Y)
 
     def post(c, t):
         fx.vignette(c, 0.55)

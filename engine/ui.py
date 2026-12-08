@@ -357,7 +357,7 @@ def icon_phone(c, cx, cy, h, col="ink", screen="#0d1418", a=1.0, glow=0.0):
         c.drawPath(sc, fill("#9fe0ff", glow * 0.6 * a, blur=30, blend=skia.BlendMode.kPlus))
 
 
-def decision_cards(c, t, t0, left, right, y=1120, a=1.0):
+def decision_cards(c, t, t0, left, right, y=1120, a=1.0, w=430, h=470, x0=85, gap=50):
     """left/right: dict(label, sub, col, icon in {'wheel','badge'}). Spring in from below."""
     for i, d in enumerate((left, right)):
         ti = t0 + i * 0.18
@@ -365,8 +365,7 @@ def decision_cards(c, t, t0, left, right, y=1120, a=1.0):
             continue
         s = spring(t - ti, freq=1.5, damp=6.0)
         al = clamp((t - ti) * 6) * a
-        w, h = 430, 470
-        x = 85 + i * (w + 50)
+        x = x0 + i * (w + gap)
         yy = y + (1 - s) * 500
         hover = math.sin((t - ti) * 2.2 + i * 1.5) * 6
         c.save()
