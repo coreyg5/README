@@ -1,0 +1,1821 @@
+{
+ "duration": 115.378,
+ "lines": [
+  {
+   "id": "hook1",
+   "speaker": "narrator",
+   "start": 0.35,
+   "end": 6.274,
+   "text": "It's 2 a.m. A stranger just dropped $50,000 on your passenger seat.",
+   "heard": "It's 2am, a stranger just dropped $50 ,000 on your passenger seat.",
+   "words": [
+    {
+     "w": "It's",
+     "start": 0.35,
+     "end": 0.57,
+     "key": false
+    },
+    {
+     "w": "2",
+     "start": 0.57,
+     "end": 1.53,
+     "key": false
+    },
+    {
+     "w": "a.m.",
+     "start": 2.33,
+     "end": 2.41,
+     "key": false
+    },
+    {
+     "w": "A",
+     "start": 2.41,
+     "end": 2.81,
+     "key": false
+    },
+    {
+     "w": "stranger",
+     "start": 2.81,
+     "end": 3.27,
+     "key": false
+    },
+    {
+     "w": "just",
+     "start": 3.27,
+     "end": 3.65,
+     "key": false
+    },
+    {
+     "w": "dropped",
+     "start": 3.65,
+     "end": 4.11,
+     "key": false
+    },
+    {
+     "w": "$50,000",
+     "start": 4.11,
+     "end": 4.69,
+     "key": true
+    },
+    {
+     "w": "on",
+     "start": 4.69,
+     "end": 5.19,
+     "key": false
+    },
+    {
+     "w": "your",
+     "start": 5.19,
+     "end": 5.35,
+     "key": false
+    },
+    {
+     "w": "passenger",
+     "start": 5.35,
+     "end": 5.79,
+     "key": false
+    },
+    {
+     "w": "seat.",
+     "start": 5.79,
+     "end": 6.19,
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "hook2",
+   "speaker": "narrator",
+   "start": 6.844,
+   "end": 8.567,
+   "text": "All he wants... is a ride.",
+   "heard": "All he wants is a ride.",
+   "words": [
+    {
+     "w": "All",
+     "start": 6.844,
+     "end": 7.024,
+     "key": false
+    },
+    {
+     "w": "he",
+     "start": 7.024,
+     "end": 7.144,
+     "key": false
+    },
+    {
+     "w": "wants...",
+     "start": 7.144,
+     "end": 7.504,
+     "key": false
+    },
+    {
+     "w": "is",
+     "start": 7.504,
+     "end": 7.864,
+     "key": false
+    },
+    {
+     "w": "a",
+     "start": 7.864,
+     "end": 8.044,
+     "key": false
+    },
+    {
+     "w": "ride.",
+     "start": 8.044,
+     "end": 8.344,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "rules",
+   "speaker": "narrator",
+   "start": 9.687,
+   "end": 14.009,
+   "text": "400 miles. One address. No phones. No stops.",
+   "heard": "400 miles, one address, no phones, no stops.",
+   "words": [
+    {
+     "w": "400",
+     "start": 9.687,
+     "end": 10.267,
+     "key": true
+    },
+    {
+     "w": "miles.",
+     "start": 10.267,
+     "end": 10.847,
+     "key": false
+    },
+    {
+     "w": "One",
+     "start": 11.267,
+     "end": 11.487,
+     "key": false
+    },
+    {
+     "w": "address.",
+     "start": 11.487,
+     "end": 11.927,
+     "key": false
+    },
+    {
+     "w": "No",
+     "start": 12.387,
+     "end": 12.507,
+     "key": true
+    },
+    {
+     "w": "phones.",
+     "start": 12.507,
+     "end": 12.987,
+     "key": false
+    },
+    {
+     "w": "No",
+     "start": 13.207,
+     "end": 13.327,
+     "key": true
+    },
+    {
+     "w": "stops.",
+     "start": 13.327,
+     "end": 13.747,
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "rent",
+   "speaker": "narrator",
+   "start": 14.579,
+   "end": 17.945,
+   "text": "You drive a night cab. Your rent is 3 months late.",
+   "heard": "You drive a night cab. Your rent is three months late.",
+   "words": [
+    {
+     "w": "You",
+     "start": 14.579,
+     "end": 14.719,
+     "key": false
+    },
+    {
+     "w": "drive",
+     "start": 14.719,
+     "end": 14.979,
+     "key": false
+    },
+    {
+     "w": "a",
+     "start": 14.979,
+     "end": 15.159,
+     "key": false
+    },
+    {
+     "w": "night",
+     "start": 15.159,
+     "end": 15.319,
+     "key": false
+    },
+    {
+     "w": "cab.",
+     "start": 15.319,
+     "end": 15.779,
+     "key": false
+    },
+    {
+     "w": "Your",
+     "start": 16.319,
+     "end": 16.419,
+     "key": false
+    },
+    {
+     "w": "rent",
+     "start": 16.419,
+     "end": 16.679,
+     "key": false
+    },
+    {
+     "w": "is",
+     "start": 16.679,
+     "end": 16.899,
+     "key": false
+    },
+    {
+     "w": "3",
+     "start": 16.899,
+     "end": 17.199,
+     "key": false
+    },
+    {
+     "w": "months",
+     "start": 17.199,
+     "end": 17.439,
+     "key": false
+    },
+    {
+     "w": "late.",
+     "start": 17.439,
+     "end": 17.759,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "fix",
+   "speaker": "narrator",
+   "start": 18.465,
+   "end": 20.568,
+   "text": "$50,000 would fix everything.",
+   "heard": "50 ,000 would fix everything.",
+   "words": [
+    {
+     "w": "$50,000",
+     "start": 18.465,
+     "end": 19.428,
+     "key": false
+    },
+    {
+     "w": "would",
+     "start": 19.428,
+     "end": 19.618,
+     "key": false
+    },
+    {
+     "w": "fix",
+     "start": 19.618,
+     "end": 19.882,
+     "key": false
+    },
+    {
+     "w": "everything.",
+     "start": 19.882,
+     "end": 20.325,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "phone",
+   "speaker": "narrator",
+   "start": 21.238,
+   "end": 25.326,
+   "text": "He asks you to switch off your phone. Then, the dispatch radio.",
+   "heard": "he asks you to switch off your phone, then the dispatch radio.",
+   "words": [
+    {
+     "w": "He",
+     "start": 21.238,
+     "end": 21.378,
+     "key": false
+    },
+    {
+     "w": "asks",
+     "start": 21.378,
+     "end": 21.638,
+     "key": false
+    },
+    {
+     "w": "you",
+     "start": 21.638,
+     "end": 21.838,
+     "key": false
+    },
+    {
+     "w": "to",
+     "start": 21.838,
+     "end": 21.958,
+     "key": false
+    },
+    {
+     "w": "switch",
+     "start": 21.958,
+     "end": 22.198,
+     "key": false
+    },
+    {
+     "w": "off",
+     "start": 22.198,
+     "end": 22.418,
+     "key": false
+    },
+    {
+     "w": "your",
+     "start": 22.418,
+     "end": 22.578,
+     "key": false
+    },
+    {
+     "w": "phone.",
+     "start": 22.578,
+     "end": 22.998,
+     "key": true
+    },
+    {
+     "w": "Then,",
+     "start": 23.478,
+     "end": 23.818,
+     "key": false
+    },
+    {
+     "w": "the",
+     "start": 23.818,
+     "end": 24.138,
+     "key": false
+    },
+    {
+     "w": "dispatch",
+     "start": 24.138,
+     "end": 24.538,
+     "key": false
+    },
+    {
+     "w": "radio.",
+     "start": 24.538,
+     "end": 25.018,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "nobody",
+   "speaker": "narrator",
+   "start": 25.846,
+   "end": 27.654,
+   "text": "Now nobody knows where you are.",
+   "heard": "Now nobody knows where you are.",
+   "words": [
+    {
+     "w": "Now",
+     "start": 25.846,
+     "end": 26.106,
+     "key": false
+    },
+    {
+     "w": "nobody",
+     "start": 26.106,
+     "end": 26.526,
+     "key": true
+    },
+    {
+     "w": "knows",
+     "start": 26.526,
+     "end": 26.866,
+     "key": false
+    },
+    {
+     "w": "where",
+     "start": 26.866,
+     "end": 27.146,
+     "key": false
+    },
+    {
+     "w": "you",
+     "start": 27.146,
+     "end": 27.346,
+     "key": false
+    },
+    {
+     "w": "are.",
+     "start": 27.346,
+     "end": 27.626,
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "stat1",
+   "speaker": "narrator",
+   "start": 28.274,
+   "end": 34.73,
+   "text": "And that matters. Taxi drivers are murdered on the job at over 20 times the rate of other workers.",
+   "heard": "And that matters.",
+   "words": [
+    {
+     "w": "And",
+     "start": 28.274,
+     "end": 28.296,
+     "key": false
+    },
+    {
+     "w": "that",
+     "start": 28.296,
+     "end": 28.326,
+     "key": false
+    },
+    {
+     "w": "matters.",
+     "start": 28.326,
+     "end": 28.386,
+     "key": false
+    },
+    {
+     "w": "Taxi",
+     "start": 28.386,
+     "end": 28.422,
+     "key": false
+    },
+    {
+     "w": "drivers",
+     "start": 28.422,
+     "end": 28.488,
+     "key": false
+    },
+    {
+     "w": "are",
+     "start": 28.488,
+     "end": 28.516,
+     "key": false
+    },
+    {
+     "w": "murdered",
+     "start": 28.516,
+     "end": 28.591,
+     "key": true
+    },
+    {
+     "w": "on",
+     "start": 28.591,
+     "end": 28.613,
+     "key": false
+    },
+    {
+     "w": "the",
+     "start": 28.613,
+     "end": 28.646,
+     "key": false
+    },
+    {
+     "w": "job",
+     "start": 28.646,
+     "end": 28.68,
+     "key": false
+    },
+    {
+     "w": "at",
+     "start": 28.68,
+     "end": 28.703,
+     "key": false
+    },
+    {
+     "w": "over",
+     "start": 28.703,
+     "end": 28.748,
+     "key": false
+    },
+    {
+     "w": "20",
+     "start": 28.748,
+     "end": 28.77,
+     "key": true
+    },
+    {
+     "w": "times",
+     "start": 28.77,
+     "end": 28.826,
+     "key": true
+    },
+    {
+     "w": "the",
+     "start": 28.826,
+     "end": 28.86,
+     "key": false
+    },
+    {
+     "w": "rate",
+     "start": 28.86,
+     "end": 28.905,
+     "key": false
+    },
+    {
+     "w": "of",
+     "start": 28.905,
+     "end": 28.928,
+     "key": false
+    },
+    {
+     "w": "other",
+     "start": 28.928,
+     "end": 28.984,
+     "key": false
+    },
+    {
+     "w": "workers.",
+     "start": 28.984,
+     "end": 29.074,
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "mirror",
+   "speaker": "narrator",
+   "start": 35.3,
+   "end": 37.448,
+   "text": "You check the mirror. He hasn't blinked.",
+   "heard": "You check the mirror, he hasn't blinked.",
+   "words": [
+    {
+     "w": "You",
+     "start": 35.3,
+     "end": 35.44,
+     "key": false
+    },
+    {
+     "w": "check",
+     "start": 35.44,
+     "end": 35.66,
+     "key": false
+    },
+    {
+     "w": "the",
+     "start": 35.66,
+     "end": 35.88,
+     "key": false
+    },
+    {
+     "w": "mirror.",
+     "start": 35.88,
+     "end": 36.16,
+     "key": false
+    },
+    {
+     "w": "He",
+     "start": 36.48,
+     "end": 36.6,
+     "key": false
+    },
+    {
+     "w": "hasn't",
+     "start": 36.6,
+     "end": 36.94,
+     "key": false
+    },
+    {
+     "w": "blinked.",
+     "start": 36.94,
+     "end": 37.18,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "thump",
+   "speaker": "narrator",
+   "start": 38.268,
+   "end": 41.252,
+   "text": "Mile 140. Something thumps in the trunk.",
+   "heard": "Mile 140, something thumps in the trunk.",
+   "words": [
+    {
+     "w": "Mile",
+     "start": 38.268,
+     "end": 38.628,
+     "key": false
+    },
+    {
+     "w": "140.",
+     "start": 38.628,
+     "end": 39.228,
+     "key": false
+    },
+    {
+     "w": "Something",
+     "start": 39.728,
+     "end": 40.068,
+     "key": false
+    },
+    {
+     "w": "thumps",
+     "start": 40.068,
+     "end": 40.468,
+     "key": false
+    },
+    {
+     "w": "in",
+     "start": 40.468,
+     "end": 40.648,
+     "key": false
+    },
+    {
+     "w": "the",
+     "start": 40.648,
+     "end": 40.768,
+     "key": false
+    },
+    {
+     "w": "trunk.",
+     "start": 40.768,
+     "end": 41.048,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "luggage",
+   "speaker": "narrator",
+   "start": 42.322,
+   "end": 43.554,
+   "text": "He says it's luggage.",
+   "heard": "He says it's luggage.",
+   "words": [
+    {
+     "w": "He",
+     "start": 42.322,
+     "end": 42.462,
+     "key": false
+    },
+    {
+     "w": "says",
+     "start": 42.462,
+     "end": 42.682,
+     "key": false
+    },
+    {
+     "w": "it's",
+     "start": 42.682,
+     "end": 42.982,
+     "key": false
+    },
+    {
+     "w": "luggage.",
+     "start": 42.982,
+     "end": 43.242,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "nobags",
+   "speaker": "narrator",
+   "start": 44.074,
+   "end": 45.422,
+   "text": "But he got in with nothing.",
+   "heard": "But he got in with nothing.",
+   "words": [
+    {
+     "w": "But",
+     "start": 44.074,
+     "end": 44.194,
+     "key": false
+    },
+    {
+     "w": "he",
+     "start": 44.194,
+     "end": 44.294,
+     "key": false
+    },
+    {
+     "w": "got",
+     "start": 44.294,
+     "end": 44.534,
+     "key": false
+    },
+    {
+     "w": "in",
+     "start": 44.534,
+     "end": 44.734,
+     "key": false
+    },
+    {
+     "w": "with",
+     "start": 44.734,
+     "end": 44.914,
+     "key": false
+    },
+    {
+     "w": "nothing.",
+     "start": 44.914,
+     "end": 45.214,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "irs",
+   "speaker": "narrator",
+   "start": 46.442,
+   "end": 56.587,
+   "text": "And here's problem two. Taking over $10,000 in cash for your business means filing a report with the IRS within 15 days.",
+   "heard": "And here's problem two. Taking over $10 ,000 in cash for your business means filing a report with the IRS within 15 days.",
+   "words": [
+    {
+     "w": "And",
+     "start": 46.442,
+     "end": 46.582,
+     "key": false
+    },
+    {
+     "w": "here's",
+     "start": 46.582,
+     "end": 46.922,
+     "key": false
+    },
+    {
+     "w": "problem",
+     "start": 46.922,
+     "end": 47.162,
+     "key": false
+    },
+    {
+     "w": "two.",
+     "start": 47.162,
+     "end": 48.342,
+     "key": false
+    },
+    {
+     "w": "Taking",
+     "start": 48.342,
+     "end": 48.522,
+     "key": false
+    },
+    {
+     "w": "over",
+     "start": 48.522,
+     "end": 48.802,
+     "key": false
+    },
+    {
+     "w": "$10,000",
+     "start": 48.802,
+     "end": 49.582,
+     "key": true
+    },
+    {
+     "w": "in",
+     "start": 49.582,
+     "end": 50.162,
+     "key": false
+    },
+    {
+     "w": "cash",
+     "start": 50.162,
+     "end": 50.462,
+     "key": false
+    },
+    {
+     "w": "for",
+     "start": 50.462,
+     "end": 50.742,
+     "key": false
+    },
+    {
+     "w": "your",
+     "start": 50.742,
+     "end": 50.942,
+     "key": false
+    },
+    {
+     "w": "business",
+     "start": 50.942,
+     "end": 51.382,
+     "key": false
+    },
+    {
+     "w": "means",
+     "start": 51.382,
+     "end": 51.722,
+     "key": false
+    },
+    {
+     "w": "filing",
+     "start": 51.722,
+     "end": 52.262,
+     "key": false
+    },
+    {
+     "w": "a",
+     "start": 52.262,
+     "end": 52.502,
+     "key": false
+    },
+    {
+     "w": "report",
+     "start": 52.502,
+     "end": 52.942,
+     "key": false
+    },
+    {
+     "w": "with",
+     "start": 52.942,
+     "end": 53.182,
+     "key": false
+    },
+    {
+     "w": "the",
+     "start": 53.182,
+     "end": 53.322,
+     "key": false
+    },
+    {
+     "w": "IRS",
+     "start": 53.322,
+     "end": 54.182,
+     "key": true
+    },
+    {
+     "w": "within",
+     "start": 54.182,
+     "end": 55.402,
+     "key": false
+    },
+    {
+     "w": "15",
+     "start": 55.402,
+     "end": 55.882,
+     "key": true
+    },
+    {
+     "w": "days.",
+     "start": 55.882,
+     "end": 56.262,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "promise",
+   "speaker": "narrator",
+   "start": 57.107,
+   "end": 59.409,
+   "text": "He made you promise. No paperwork.",
+   "heard": "He made you promise, no paperwork.",
+   "words": [
+    {
+     "w": "He",
+     "start": 57.107,
+     "end": 57.227,
+     "key": false
+    },
+    {
+     "w": "made",
+     "start": 57.227,
+     "end": 57.387,
+     "key": false
+    },
+    {
+     "w": "you",
+     "start": 57.387,
+     "end": 57.567,
+     "key": false
+    },
+    {
+     "w": "promise.",
+     "start": 57.567,
+     "end": 58.047,
+     "key": false
+    },
+    {
+     "w": "No",
+     "start": 58.367,
+     "end": 58.627,
+     "key": false
+    },
+    {
+     "w": "paperwork.",
+     "start": 58.627,
+     "end": 59.067,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "stateline",
+   "speaker": "narrator",
+   "start": 60.079,
+   "end": 62.647,
+   "text": "Mile 210. You cross the state line.",
+   "heard": "Mile 210, you cross the state line.",
+   "words": [
+    {
+     "w": "Mile",
+     "start": 60.079,
+     "end": 60.359,
+     "key": false
+    },
+    {
+     "w": "210.",
+     "start": 60.359,
+     "end": 60.859,
+     "key": false
+    },
+    {
+     "w": "You",
+     "start": 61.359,
+     "end": 61.439,
+     "key": false
+    },
+    {
+     "w": "cross",
+     "start": 61.439,
+     "end": 61.679,
+     "key": false
+    },
+    {
+     "w": "the",
+     "start": 61.679,
+     "end": 61.899,
+     "key": false
+    },
+    {
+     "w": "state",
+     "start": 61.899,
+     "end": 62.139,
+     "key": true
+    },
+    {
+     "w": "line.",
+     "start": 62.139,
+     "end": 62.519,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "gas",
+   "speaker": "narrator",
+   "start": 63.167,
+   "end": 68.279,
+   "text": "12 miles of gas left. One station ahead. A police cruiser, out front.",
+   "heard": "12 miles of gas left, one station ahead, a police cruiser out front.",
+   "words": [
+    {
+     "w": "12",
+     "start": 63.167,
+     "end": 63.427,
+     "key": true
+    },
+    {
+     "w": "miles",
+     "start": 63.427,
+     "end": 63.767,
+     "key": false
+    },
+    {
+     "w": "of",
+     "start": 63.767,
+     "end": 63.987,
+     "key": false
+    },
+    {
+     "w": "gas",
+     "start": 63.987,
+     "end": 64.247,
+     "key": false
+    },
+    {
+     "w": "left.",
+     "start": 64.247,
+     "end": 64.667,
+     "key": false
+    },
+    {
+     "w": "One",
+     "start": 65.147,
+     "end": 65.327,
+     "key": false
+    },
+    {
+     "w": "station",
+     "start": 65.327,
+     "end": 65.727,
+     "key": false
+    },
+    {
+     "w": "ahead.",
+     "start": 65.727,
+     "end": 66.147,
+     "key": false
+    },
+    {
+     "w": "A",
+     "start": 66.647,
+     "end": 66.747,
+     "key": false
+    },
+    {
+     "w": "police",
+     "start": 66.747,
+     "end": 67.027,
+     "key": true
+    },
+    {
+     "w": "cruiser,",
+     "start": 67.027,
+     "end": 67.487,
+     "key": false
+    },
+    {
+     "w": "out",
+     "start": 67.487,
+     "end": 67.767,
+     "key": false
+    },
+    {
+     "w": "front.",
+     "start": 67.767,
+     "end": 68.087,
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "keep1",
+   "speaker": "narrator",
+   "start": 68.849,
+   "end": 70.801,
+   "text": "He leans forward. Two words.",
+   "heard": "He leans forward, two words.",
+   "words": [
+    {
+     "w": "He",
+     "start": 68.849,
+     "end": 68.989,
+     "key": false
+    },
+    {
+     "w": "leans",
+     "start": 68.989,
+     "end": 69.189,
+     "key": false
+    },
+    {
+     "w": "forward.",
+     "start": 69.189,
+     "end": 69.729,
+     "key": false
+    },
+    {
+     "w": "Two",
+     "start": 69.969,
+     "end": 70.149,
+     "key": false
+    },
+    {
+     "w": "words.",
+     "start": 70.149,
+     "end": 70.489,
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "keep2",
+   "speaker": "passenger",
+   "start": 71.271,
+   "end": 72.419,
+   "text": "\"Keep driving.\"",
+   "heard": "Keep driving.",
+   "words": [
+    {
+     "w": "\"Keep",
+     "start": 71.271,
+     "end": 71.551,
+     "key": true
+    },
+    {
+     "w": "driving.\"",
+     "start": 71.551,
+     "end": 72.011,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "radio",
+   "speaker": "narrator",
+   "start": 73.639,
+   "end": 79.403,
+   "text": "Then the radio you switched off crackles to life. Police are looking for a taxi. Your plate.",
+   "heard": "Then the radio you switched off crackles to life. Police are looking for a taxi. Your plate.",
+   "words": [
+    {
+     "w": "Then",
+     "start": 73.639,
+     "end": 73.799,
+     "key": false
+    },
+    {
+     "w": "the",
+     "start": 73.799,
+     "end": 73.939,
+     "key": false
+    },
+    {
+     "w": "radio",
+     "start": 73.939,
+     "end": 74.359,
+     "key": false
+    },
+    {
+     "w": "you",
+     "start": 74.359,
+     "end": 74.599,
+     "key": false
+    },
+    {
+     "w": "switched",
+     "start": 74.599,
+     "end": 74.879,
+     "key": true
+    },
+    {
+     "w": "off",
+     "start": 74.879,
+     "end": 75.179,
+     "key": true
+    },
+    {
+     "w": "crackles",
+     "start": 75.179,
+     "end": 75.639,
+     "key": false
+    },
+    {
+     "w": "to",
+     "start": 75.639,
+     "end": 75.799,
+     "key": false
+    },
+    {
+     "w": "life.",
+     "start": 75.799,
+     "end": 76.179,
+     "key": false
+    },
+    {
+     "w": "Police",
+     "start": 76.959,
+     "end": 76.959,
+     "key": false
+    },
+    {
+     "w": "are",
+     "start": 76.959,
+     "end": 77.219,
+     "key": false
+    },
+    {
+     "w": "looking",
+     "start": 77.219,
+     "end": 77.419,
+     "key": false
+    },
+    {
+     "w": "for",
+     "start": 77.419,
+     "end": 77.699,
+     "key": false
+    },
+    {
+     "w": "a",
+     "start": 77.699,
+     "end": 77.819,
+     "key": false
+    },
+    {
+     "w": "taxi.",
+     "start": 77.819,
+     "end": 78.319,
+     "key": false
+    },
+    {
+     "w": "Your",
+     "start": 78.859,
+     "end": 78.979,
+     "key": true
+    },
+    {
+     "w": "plate.",
+     "start": 78.979,
+     "end": 79.259,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "kidnap",
+   "speaker": "narrator",
+   "start": 80.023,
+   "end": 82.082,
+   "text": "They say the driver kidnapped someone.",
+   "heard": "They say the driver kidnapped someone.",
+   "words": [
+    {
+     "w": "They",
+     "start": 80.023,
+     "end": 80.183,
+     "key": false
+    },
+    {
+     "w": "say",
+     "start": 80.183,
+     "end": 80.423,
+     "key": false
+    },
+    {
+     "w": "the",
+     "start": 80.423,
+     "end": 80.603,
+     "key": false
+    },
+    {
+     "w": "driver",
+     "start": 80.603,
+     "end": 80.983,
+     "key": false
+    },
+    {
+     "w": "kidnapped",
+     "start": 80.983,
+     "end": 81.423,
+     "key": true
+    },
+    {
+     "w": "someone.",
+     "start": 81.423,
+     "end": 81.863,
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "federal",
+   "speaker": "narrator",
+   "start": 83.102,
+   "end": 87.971,
+   "text": "Across state lines, kidnapping is a federal crime. Up to life in prison.",
+   "heard": "Across state lines, kidnapping is a federal crime, up to life in prison.",
+   "words": [
+    {
+     "w": "Across",
+     "start": 83.102,
+     "end": 83.402,
+     "key": false
+    },
+    {
+     "w": "state",
+     "start": 83.402,
+     "end": 83.722,
+     "key": false
+    },
+    {
+     "w": "lines,",
+     "start": 83.722,
+     "end": 84.322,
+     "key": false
+    },
+    {
+     "w": "kidnapping",
+     "start": 84.522,
+     "end": 84.822,
+     "key": false
+    },
+    {
+     "w": "is",
+     "start": 84.822,
+     "end": 85.182,
+     "key": false
+    },
+    {
+     "w": "a",
+     "start": 85.182,
+     "end": 85.362,
+     "key": false
+    },
+    {
+     "w": "federal",
+     "start": 85.362,
+     "end": 85.642,
+     "key": true
+    },
+    {
+     "w": "crime.",
+     "start": 85.642,
+     "end": 86.222,
+     "key": false
+    },
+    {
+     "w": "Up",
+     "start": 86.602,
+     "end": 86.842,
+     "key": false
+    },
+    {
+     "w": "to",
+     "start": 86.842,
+     "end": 87.022,
+     "key": false
+    },
+    {
+     "w": "life",
+     "start": 87.022,
+     "end": 87.262,
+     "key": true
+    },
+    {
+     "w": "in",
+     "start": 87.262,
+     "end": 87.502,
+     "key": false
+    },
+    {
+     "w": "prison.",
+     "start": 87.502,
+     "end": 87.742,
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "smile1",
+   "speaker": "narrator",
+   "start": 88.591,
+   "end": 90.504,
+   "text": "In the mirror, he finally smiles.",
+   "heard": "In the mirror, he finally smiles.",
+   "words": [
+    {
+     "w": "In",
+     "start": 88.591,
+     "end": 88.731,
+     "key": false
+    },
+    {
+     "w": "the",
+     "start": 88.731,
+     "end": 88.811,
+     "key": false
+    },
+    {
+     "w": "mirror,",
+     "start": 88.811,
+     "end": 89.051,
+     "key": false
+    },
+    {
+     "w": "he",
+     "start": 89.191,
+     "end": 89.291,
+     "key": false
+    },
+    {
+     "w": "finally",
+     "start": 89.291,
+     "end": 89.671,
+     "key": false
+    },
+    {
+     "w": "smiles.",
+     "start": 89.671,
+     "end": 90.111,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "smile2",
+   "speaker": "passenger",
+   "start": 91.024,
+   "end": 93.495,
+   "text": "\"Now you know why I paid so much.\"",
+   "heard": "Now you know why I paid so much.",
+   "words": [
+    {
+     "w": "\"Now",
+     "start": 91.024,
+     "end": 91.344,
+     "key": false
+    },
+    {
+     "w": "you",
+     "start": 91.344,
+     "end": 91.544,
+     "key": false
+    },
+    {
+     "w": "know",
+     "start": 91.544,
+     "end": 91.744,
+     "key": false
+    },
+    {
+     "w": "why",
+     "start": 91.744,
+     "end": 92.024,
+     "key": false
+    },
+    {
+     "w": "I",
+     "start": 92.024,
+     "end": 92.264,
+     "key": false
+    },
+    {
+     "w": "paid",
+     "start": 92.264,
+     "end": 92.504,
+     "key": true
+    },
+    {
+     "w": "so",
+     "start": 92.504,
+     "end": 92.904,
+     "key": false
+    },
+    {
+     "w": "much.\"",
+     "start": 92.904,
+     "end": 93.224,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "exit",
+   "speaker": "narrator",
+   "start": 94.615,
+   "end": 97.093,
+   "text": "Exit 9. Police station. One mile.",
+   "heard": "Exit 9, Police Station, one mile.",
+   "words": [
+    {
+     "w": "Exit",
+     "start": 94.615,
+     "end": 94.895,
+     "key": false
+    },
+    {
+     "w": "9.",
+     "start": 94.895,
+     "end": 95.295,
+     "key": false
+    },
+    {
+     "w": "Police",
+     "start": 95.475,
+     "end": 95.655,
+     "key": true
+    },
+    {
+     "w": "station.",
+     "start": 95.655,
+     "end": 96.155,
+     "key": true
+    },
+    {
+     "w": "One",
+     "start": 96.415,
+     "end": 96.595,
+     "key": false
+    },
+    {
+     "w": "mile.",
+     "start": 96.595,
+     "end": 96.895,
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "drive",
+   "speaker": "narrator",
+   "start": 97.663,
+   "end": 102.314,
+   "text": "Finish the drive, and the $50K is yours. He takes what's in the trunk.",
+   "heard": "Finish the drive and the 50 grand is yours. He takes what's in the trunk.",
+   "words": [
+    {
+     "w": "Finish",
+     "start": 97.663,
+     "end": 97.899,
+     "key": false
+    },
+    {
+     "w": "the",
+     "start": 97.899,
+     "end": 98.127,
+     "key": false
+    },
+    {
+     "w": "drive,",
+     "start": 98.127,
+     "end": 98.636,
+     "key": false
+    },
+    {
+     "w": "and",
+     "start": 98.636,
+     "end": 98.87,
+     "key": false
+    },
+    {
+     "w": "the",
+     "start": 98.87,
+     "end": 99.256,
+     "key": false
+    },
+    {
+     "w": "$50K",
+     "start": 99.256,
+     "end": 99.551,
+     "key": true
+    },
+    {
+     "w": "is",
+     "start": 99.551,
+     "end": 99.746,
+     "key": false
+    },
+    {
+     "w": "yours.",
+     "start": 99.746,
+     "end": 100.176,
+     "key": false
+    },
+    {
+     "w": "He",
+     "start": 100.176,
+     "end": 100.989,
+     "key": false
+    },
+    {
+     "w": "takes",
+     "start": 100.989,
+     "end": 101.255,
+     "key": false
+    },
+    {
+     "w": "what's",
+     "start": 101.255,
+     "end": 101.62,
+     "key": false
+    },
+    {
+     "w": "in",
+     "start": 101.62,
+     "end": 101.711,
+     "key": false
+    },
+    {
+     "w": "the",
+     "start": 101.711,
+     "end": 101.835,
+     "key": false
+    },
+    {
+     "w": "trunk.",
+     "start": 101.835,
+     "end": 102.083,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "stop",
+   "speaker": "narrator",
+   "start": 102.834,
+   "end": 107.192,
+   "text": "Pull in, and you're the driver with a moving trunk... and unreported cash.",
+   "heard": "Pull in and you're the driver with a moving trunk and unreported cash.",
+   "words": [
+    {
+     "w": "Pull",
+     "start": 102.834,
+     "end": 103.034,
+     "key": false
+    },
+    {
+     "w": "in,",
+     "start": 103.034,
+     "end": 103.274,
+     "key": false
+    },
+    {
+     "w": "and",
+     "start": 103.274,
+     "end": 103.454,
+     "key": false
+    },
+    {
+     "w": "you're",
+     "start": 103.454,
+     "end": 103.634,
+     "key": false
+    },
+    {
+     "w": "the",
+     "start": 103.634,
+     "end": 103.754,
+     "key": false
+    },
+    {
+     "w": "driver",
+     "start": 103.754,
+     "end": 104.074,
+     "key": false
+    },
+    {
+     "w": "with",
+     "start": 104.074,
+     "end": 104.334,
+     "key": false
+    },
+    {
+     "w": "a",
+     "start": 104.334,
+     "end": 104.474,
+     "key": false
+    },
+    {
+     "w": "moving",
+     "start": 104.474,
+     "end": 104.774,
+     "key": true
+    },
+    {
+     "w": "trunk...",
+     "start": 104.774,
+     "end": 105.234,
+     "key": false
+    },
+    {
+     "w": "and",
+     "start": 105.234,
+     "end": 105.854,
+     "key": false
+    },
+    {
+     "w": "unreported",
+     "start": 105.854,
+     "end": 106.514,
+     "key": true
+    },
+    {
+     "w": "cash.",
+     "start": 106.514,
+     "end": 106.914,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "ask",
+   "speaker": "narrator",
+   "start": 107.812,
+   "end": 110.981,
+   "text": "So. Do you finish the drive... or pull into the station?",
+   "heard": "So do you finish the drive or pull into the station?",
+   "words": [
+    {
+     "w": "So.",
+     "start": 107.812,
+     "end": 108.072,
+     "key": false
+    },
+    {
+     "w": "Do",
+     "start": 108.072,
+     "end": 108.252,
+     "key": false
+    },
+    {
+     "w": "you",
+     "start": 108.252,
+     "end": 108.372,
+     "key": false
+    },
+    {
+     "w": "finish",
+     "start": 108.372,
+     "end": 108.572,
+     "key": false
+    },
+    {
+     "w": "the",
+     "start": 108.572,
+     "end": 108.772,
+     "key": false
+    },
+    {
+     "w": "drive...",
+     "start": 108.772,
+     "end": 109.172,
+     "key": true
+    },
+    {
+     "w": "or",
+     "start": 109.172,
+     "end": 109.852,
+     "key": false
+    },
+    {
+     "w": "pull",
+     "start": 109.852,
+     "end": 110.092,
+     "key": false
+    },
+    {
+     "w": "into",
+     "start": 110.092,
+     "end": 110.272,
+     "key": false
+    },
+    {
+     "w": "the",
+     "start": 110.272,
+     "end": 110.432,
+     "key": false
+    },
+    {
+     "w": "station?",
+     "start": 110.432,
+     "end": 110.692,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "speaker": "narrator",
+   "start": 111.501,
+   "end": 113.779,
+   "text": "Comment below: DRIVE or STOP.",
+   "heard": "Comment below, drive, or stop.",
+   "words": [
+    {
+     "w": "Comment",
+     "start": 111.501,
+     "end": 111.801,
+     "key": false
+    },
+    {
+     "w": "below:",
+     "start": 111.801,
+     "end": 112.221,
+     "key": false
+    },
+    {
+     "w": "DRIVE",
+     "start": 112.481,
+     "end": 112.781,
+     "key": true
+    },
+    {
+     "w": "or",
+     "start": 113.161,
+     "end": 113.201,
+     "key": false
+    },
+    {
+     "w": "STOP.",
+     "start": 113.201,
+     "end": 113.581,
+     "key": true
+    }
+   ]
+  }
+ ]
+}

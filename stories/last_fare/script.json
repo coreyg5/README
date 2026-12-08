@@ -1,0 +1,293 @@
+{
+ "title": "THE LAST FARE",
+ "part": 1,
+ "fictional": true,
+ "voices": {
+  "narrator": {
+   "voice": "am_michael",
+   "speed": 0.98,
+   "lang": "en-us"
+  },
+  "passenger": {
+   "voice": "am_onyx",
+   "speed": 0.88,
+   "lang": "en-us",
+   "pitch": 0.93
+  }
+ },
+ "lines": [
+  {
+   "id": "hook1",
+   "tts": "It's two A.M. A stranger just dropped fifty thousand dollars on your passenger seat.",
+   "text": "It's 2 a.m. A stranger just dropped $50,000 on your passenger seat.",
+   "keys": [
+    "$50,000"
+   ],
+   "pause": 0.57
+  },
+  {
+   "id": "hook2",
+   "tts": "All he wants... is a ride.",
+   "text": "All he wants... is a ride.",
+   "keys": [
+    "ride."
+   ],
+   "pause": 1.12
+  },
+  {
+   "id": "rules",
+   "tts": "Four hundred miles. One address. No phones. No stops.",
+   "text": "400 miles. One address. No phones. No stops.",
+   "keys": [
+    "400",
+    "No"
+   ],
+   "pause": 0.57
+  },
+  {
+   "id": "rent",
+   "tts": "You drive a night cab. Your rent is three months late.",
+   "text": "You drive a night cab. Your rent is 3 months late.",
+   "keys": [
+    "late."
+   ],
+   "pause": 0.52
+  },
+  {
+   "id": "fix",
+   "tts": "Fifty thousand would fix everything.",
+   "text": "$50,000 would fix everything.",
+   "keys": [
+    "everything."
+   ],
+   "pause": 0.67
+  },
+  {
+   "id": "phone",
+   "tts": "He asks you to switch off your phone. Then, the dispatch radio.",
+   "text": "He asks you to switch off your phone. Then, the dispatch radio.",
+   "keys": [
+    "phone.",
+    "radio."
+   ],
+   "pause": 0.52
+  },
+  {
+   "id": "nobody",
+   "tts": "Now nobody knows where you are.",
+   "text": "Now nobody knows where you are.",
+   "keys": [
+    "nobody"
+   ],
+   "pause": 0.62
+  },
+  {
+   "id": "stat1",
+   "tts": "And that matters. Taxi drivers are murdered on the job at over twenty times the rate of other workers.",
+   "text": "And that matters. Taxi drivers are murdered on the job at over 20 times the rate of other workers.",
+   "keys": [
+    "murdered",
+    "20",
+    "times"
+   ],
+   "pause": 0.57
+  },
+  {
+   "id": "mirror",
+   "tts": "You check the mirror. He hasn't blinked.",
+   "text": "You check the mirror. He hasn't blinked.",
+   "keys": [
+    "blinked."
+   ],
+   "pause": 0.82
+  },
+  {
+   "id": "thump",
+   "tts": "Mile one forty. Something thumps in the trunk.",
+   "text": "Mile 140. Something thumps in the trunk.",
+   "keys": [
+    "trunk."
+   ],
+   "pause": 1.07
+  },
+  {
+   "id": "luggage",
+   "tts": "He says it's luggage.",
+   "text": "He says it's luggage.",
+   "keys": [
+    "luggage."
+   ],
+   "pause": 0.52
+  },
+  {
+   "id": "nobags",
+   "tts": "But he got in with nothing.",
+   "text": "But he got in with nothing.",
+   "keys": [
+    "nothing."
+   ],
+   "pause": 1.02
+  },
+  {
+   "id": "irs",
+   "tts": "And here's problem two. Taking over ten thousand dollars in cash for your business means filing a report with the I.R.S. within fifteen days.",
+   "text": "And here's problem two. Taking over $10,000 in cash for your business means filing a report with the IRS within 15 days.",
+   "keys": [
+    "$10,000",
+    "IRS",
+    "15",
+    "days."
+   ],
+   "pause": 0.52
+  },
+  {
+   "id": "promise",
+   "tts": "He made you promise. No paperwork.",
+   "text": "He made you promise. No paperwork.",
+   "keys": [
+    "paperwork."
+   ],
+   "pause": 0.67
+  },
+  {
+   "id": "stateline",
+   "tts": "Mile two ten. You cross the state line.",
+   "text": "Mile 210. You cross the state line.",
+   "keys": [
+    "state",
+    "line."
+   ],
+   "pause": 0.52
+  },
+  {
+   "id": "gas",
+   "tts": "Twelve miles of gas left. One station ahead. A police cruiser, out front.",
+   "text": "12 miles of gas left. One station ahead. A police cruiser, out front.",
+   "keys": [
+    "12",
+    "police"
+   ],
+   "pause": 0.57
+  },
+  {
+   "id": "keep1",
+   "tts": "He leans forward. Two words.",
+   "text": "He leans forward. Two words.",
+   "keys": [],
+   "pause": 0.47
+  },
+  {
+   "id": "keep2",
+   "speaker": "passenger",
+   "tts": "Keep driving.",
+   "text": "\"Keep driving.\"",
+   "keys": [
+    "\"Keep",
+    "driving.\""
+   ],
+   "pause": 1.22
+  },
+  {
+   "id": "radio",
+   "tts": "Then the radio you switched off crackles to life. Police are looking for a taxi. Your plate.",
+   "text": "Then the radio you switched off crackles to life. Police are looking for a taxi. Your plate.",
+   "keys": [
+    "switched",
+    "off",
+    "Your",
+    "plate."
+   ],
+   "pause": 0.62
+  },
+  {
+   "id": "kidnap",
+   "tts": "They say the driver kidnapped someone.",
+   "text": "They say the driver kidnapped someone.",
+   "keys": [
+    "kidnapped"
+   ],
+   "pause": 1.02
+  },
+  {
+   "id": "federal",
+   "tts": "Across state lines, kidnapping is a federal crime. Up to life in prison.",
+   "text": "Across state lines, kidnapping is a federal crime. Up to life in prison.",
+   "keys": [
+    "federal",
+    "life"
+   ],
+   "pause": 0.62
+  },
+  {
+   "id": "smile1",
+   "tts": "In the mirror, he finally smiles.",
+   "text": "In the mirror, he finally smiles.",
+   "keys": [
+    "smiles."
+   ],
+   "pause": 0.52
+  },
+  {
+   "id": "smile2",
+   "speaker": "passenger",
+   "tts": "Now you know why I paid so much.",
+   "text": "\"Now you know why I paid so much.\"",
+   "keys": [
+    "paid",
+    "much.\""
+   ],
+   "pause": 1.12
+  },
+  {
+   "id": "exit",
+   "tts": "Exit nine. Police station. One mile.",
+   "text": "Exit 9. Police station. One mile.",
+   "keys": [
+    "Police",
+    "station."
+   ],
+   "pause": 0.57
+  },
+  {
+   "id": "drive",
+   "tts": "Finish the drive, and the fifty grand is yours. He takes what's in the trunk.",
+   "text": "Finish the drive, and the $50K is yours. He takes what's in the trunk.",
+   "keys": [
+    "$50K",
+    "trunk."
+   ],
+   "pause": 0.52
+  },
+  {
+   "id": "stop",
+   "tts": "Pull in, and you're the driver with a moving trunk... and unreported cash.",
+   "text": "Pull in, and you're the driver with a moving trunk... and unreported cash.",
+   "keys": [
+    "moving",
+    "unreported",
+    "cash."
+   ],
+   "pause": 0.62
+  },
+  {
+   "id": "ask",
+   "tts": "So. Do you finish the drive... or pull into the station?",
+   "text": "So. Do you finish the drive... or pull into the station?",
+   "keys": [
+    "drive...",
+    "station?"
+   ],
+   "pause": 0.52
+  },
+  {
+   "id": "cta",
+   "tts": "Comment below. Drive... or stop.",
+   "text": "Comment below: DRIVE or STOP.",
+   "keys": [
+    "DRIVE",
+    "STOP."
+   ],
+   "pause": 1.6
+  }
+ ]
+}

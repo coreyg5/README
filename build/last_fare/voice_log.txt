@@ -1,0 +1,29 @@
+hook1         0.35-   6.27  heard: It's 2am, a stranger just dropped $50 ,000 on your passenger seat.
+hook2         6.84-   8.57  heard: All he wants is a ride.
+rules         9.69-  14.01  heard: 400 miles, one address, no phones, no stops.
+rent         14.58-  17.94  heard: You drive a night cab. Your rent is three months late.
+fix          18.46-  20.57  heard: 50 ,000 would fix everything.
+phone        21.24-  25.33  heard: he asks you to switch off your phone, then the dispatch radio.
+nobody       25.85-  27.65  heard: Now nobody knows where you are.
+stat1        28.27-  34.73  heard: And that matters.
+mirror       35.30-  37.45  heard: You check the mirror, he hasn't blinked.
+thump        38.27-  41.25  heard: Mile 140, something thumps in the trunk.
+luggage      42.32-  43.55  heard: He says it's luggage.
+nobags       44.07-  45.42  heard: But he got in with nothing.
+irs          46.44-  56.59  heard: And here's problem two. Taking over $10 ,000 in cash for your business means filing a report with the IRS within 15 days.
+promise      57.11-  59.41  heard: He made you promise, no paperwork.
+stateline    60.08-  62.65  heard: Mile 210, you cross the state line.
+gas          63.17-  68.28  heard: 12 miles of gas left, one station ahead, a police cruiser out front.
+keep1        68.85-  70.80  heard: He leans forward, two words.
+keep2        71.27-  72.42  heard: Keep driving.
+radio        73.64-  79.40  heard: Then the radio you switched off crackles to life. Police are looking for a taxi. Your plate.
+kidnap       80.02-  82.08  heard: They say the driver kidnapped someone.
+federal      83.10-  87.97  heard: Across state lines, kidnapping is a federal crime, up to life in prison.
+smile1       88.59-  90.50  heard: In the mirror, he finally smiles.
+smile2       91.02-  93.49  heard: Now you know why I paid so much.
+exit         94.61-  97.09  heard: Exit 9, Police Station, one mile.
+drive        97.66- 102.31  heard: Finish the drive and the 50 grand is yours. He takes what's in the trunk.
+stop        102.83- 107.19  heard: Pull in and you're the driver with a moving trunk and unreported cash.
+ask         107.81- 110.98  heard: So do you finish the drive or pull into the station?
+cta         111.50- 113.78  heard: Comment below, drive, or stop.
+TOTAL 115.38 s
