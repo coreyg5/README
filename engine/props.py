@@ -137,7 +137,7 @@ def wheel(c, x, y, r, t, speed=1.0):
     c.drawPath(circle(x, y, r * 0.16), fill("#2a3134"))
 
 
-def cab_side(c, x, y, t, s=1.0, speed=1.0, lights=True, bob=True, dark=0.0, sign_on=1.0):
+def cab_side(c, x, y, t, s=1.0, speed=1.0, lights=True, bob=True, dark=0.0, sign_on=1.0, trunk_open=0.0, driver_in=False, driver_lit=0.0):
     """Side view sedan facing right. (x, y) = ground point under car centre."""
     c.save()
     c.translate(x, y)
@@ -160,6 +160,16 @@ def cab_side(c, x, y, t, s=1.0, speed=1.0, lights=True, bob=True, dark=0.0, sign
     win = smooth_path([(-262, -170), (-170, -255), (110, -257), (200, -172)], True, 0.15)
     shape(c, win, "#10242b", ow=5)
     c.save(); c.clipPath(win, doAntiAlias=True)
+    if driver_in:
+        c.drawPath(oval(95, -150, 70, 40), fill("#3e4a33"))
+        c.drawPath(circle(95, -200, 40), fill(PAL["skin"]))
+        c.drawPath(circle(95, -200, 40), stroke("ink", 4))
+        c.drawPath(circle(112, -198, 4.5), fill("ink"))
+        cap = smooth_path([(52, -212), (58, -240), (95, -248), (132, -236), (140, -214)], True, 0.3)
+        c.drawPath(cap, fill("#3d463f")); c.drawPath(cap, stroke("ink", 3))
+        c.drawPath(rrect(110, -218, 46, 9, 4), fill("#2b322d"))
+        if driver_lit:
+            c.drawPath(circle(95, -200, 70), fill("#ffd9a0", 0.35 * driver_lit, blur=20, blend=skia.BlendMode.kPlus))
     c.drawPath(poly([(-200, -150), (-120, -270), (-80, -270), (-160, -150)]), fill("#6fa3a0", 0.25))
     c.restore()
     c.drawPath(poly([(-30, -258), (-24, -168)], False), stroke("ink", 12))
@@ -168,6 +178,12 @@ def cab_side(c, x, y, t, s=1.0, speed=1.0, lights=True, bob=True, dark=0.0, sign
     c.drawPath(poly([(200, -165), (206, -50)], False), stroke("ink", 3.5))
     c.drawPath(rrect(-120, -150, 40, 10, 5), fill("ink"))
     c.drawPath(rrect(100, -150, 40, 10, 5), fill("ink"))
+    if trunk_open > 0:
+        c.drawPath(rrect(-425, -172, 130, 26, 6), fill("#07100f"))
+        c.save(); c.translate(-292, -168); c.rotate(-trunk_open * 78)
+        lid = smooth_path([(0, 0), (-138, 6), (-140, -14), (-4, -22)], True, 0.1)
+        shape(c, lid, CAB_SH, ow=5)
+        c.restore()
     # roof sign
     sign = rrect(-90, -310, 170, 42, 10)
     shape(c, sign, "#f3e7c4" if sign_on > 0.5 else "#8a8270", ow=5)

@@ -386,3 +386,58 @@ def decision_cards(c, t, t0, left, right, y=1120, a=1.0):
         for j, ln in enumerate(d["sub"].split("\n")):
             text(c, ln, x + w / 2, yy + hover + 400 + j * 34, 25, "#4a504e", "mono", align="center", a=al, track=0.06)
         c.restore()
+
+
+def person_icon(c, x, y, r, col, a=1.0):
+    c.drawPath(circle(x, y - r * 0.55, r * 0.42), fill(col, a))
+    p = skia.Path()
+    p.addRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(x - r * 0.62, y - r * 0.05, r * 1.24, r * 0.95), r * 0.45, r * 0.45))
+    c.drawPath(p, fill(col, a))
+
+
+def grid_card(c, t, t_in, t_out, title, lines, pct, t_fill, source, w=860, h=980, cy=790, col="#c8283c", sub_label=""):
+    """Fact card with a 10x10 people grid that fills to pct (0-100) starting at t_fill."""
+    dy, rot, al = card_motion(t, t_in, t_out)
+    if al <= 0:
+        return
+    x = (W - w) / 2
+    y = cy - h / 2 + dy
+    c.save()
+    c.translate(W / 2, cy + dy); c.rotate(rot); c.translate(-W / 2, -(cy + dy))
+    paper_card(c, x, y, w, h, al)
+    real_stat_tag(c, x + 40, y + 36, al)
+    ty = y + 140
+    for ln in title.split("\n"):
+        text(c, ln, x + 40, ty, 60, "#141a1c", "black", a=al)
+        ty += 64
+    for i, ln in enumerate(lines):
+        li = prog(t, t_in + 0.35 + i * 0.2, t_in + 0.6 + i * 0.2)
+        text(c, ln, x + 40, ty + 6, 32, "#3a3e3c", "bold", a=al * li)
+        ty += 44
+    k = out_cubic(prog(t, t_fill, t_fill + 1.6))
+    lit = int(round(pct * k))
+    gx0, gy0, cell = x + 70, ty + 50, (w - 140) / 10
+    for i in range(100):
+        r_, c_ = i // 10, i % 10
+        on = i < lit
+        person_icon(c, gx0 + c_ * cell + cell / 2, gy0 + r_ * cell * 0.82 + cell * 0.5, cell * 0.36, col if on else "#c9c1b0", al)
+    v = int(round(pct * k))
+    text(c, f"{v}%", x + w - 40, y + 150, 120, col, "black", align="right", a=al * clamp((t - t_fill) * 4))
+    if sub_label:
+        text(c, sub_label, x + w - 40, y + 196, 24, "#3a3e3c", "xbold", align="right", a=al, track=0.06)
+    text(c, source, x + 40, y + h - 30, 19, "#8a8170", "mono", a=al)
+    c.restore()
+
+
+def tracking_box(c, t, t0, cx, cy, w, h, label, col="#ffcf40"):
+    """CCTV-style tracking brackets that snap onto a target."""
+    if t < t0:
+        return
+    k = out_back(prog(t, t0, t0 + 0.35))
+    a = clamp((t - t0) * 6)
+    ww, hh = w * (1.6 - 0.6 * k), h * (1.6 - 0.6 * k)
+    x0, y0, x1, y1 = cx - ww / 2, cy - hh / 2, cx + ww / 2, cy + hh / 2
+    L = min(ww, hh) * 0.28
+    for (px, py, dx, dy) in ((x0, y0, 1, 1), (x1, y0, -1, 1), (x0, y1, 1, -1), (x1, y1, -1, -1)):
+        c.drawPath(poly([(px, py + dy * L), (px, py), (px + dx * L, py)], False), stroke(col, 6, a, cap="square", join="miter"))
+    label_pill(c, label, cx, y0 - 22, a=a, bg=col, fg="#141414", size=26)

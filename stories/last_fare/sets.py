@@ -781,3 +781,149 @@ def driver_close_set(c, t, cam, st):
     if sir:
         props.siren_wash(c, t, sir(t))
     cam.pop(c)
+
+
+# =============================================================== PICKUP CURB (trunk loading + witness)
+CAB_X, CAB_Y, CAB_S = 650, 1500, 0.95
+WIN_X, WIN_Y, WIN_W, WIN_H = 760, 330, 230, 290  # witness window in the building behind
+
+
+@functools.lru_cache(maxsize=1)
+def _pickup_bg():
+    def d(c):
+        bg_grad(c, "#0c171c", "#1b3036")
+        # building facade behind the curb
+        c.drawRect(skia.Rect.MakeLTRB(-600, -200, W + 600, 1250), fill("#162a2f"))
+        for i in range(-4, 9):
+            for j in range(4):
+                x, y = i * 260 + 40, 60 + j * 300
+                if abs(x - WIN_X) < 10 and abs(y - WIN_Y + 270) < 10:
+                    continue
+                c.drawPath(rect(x, y, 150, 200), fill("#0c1a1e"))
+                c.drawPath(rect(x, y, 150, 200), stroke("#0a1316", 6))
+                if rnd(i * 7 + j, 33) > 0.82:
+                    c.drawPath(rect(x + 8, y + 8, 134, 184), fill("#6f8f8a", 0.18))
+        c.drawRect(skia.Rect.MakeLTRB(-600, 1250, W + 600, 1290), fill("#24383d"))
+        # sidewalk + street
+        c.drawRect(skia.Rect.MakeLTRB(-600, 1290, W + 600, 1420), fill("#2a3538"))
+        c.drawRect(skia.Rect.MakeLTRB(-600, 1420, W + 600, 2400), fill("#141c1f"))
+        c.drawRect(skia.Rect.MakeLTRB(-600, 1412, W + 600, 1428), fill("#46565a"))
+        # street lamp
+        c.drawPath(poly([(1000, 1420), (1000, 420), (930, 400)], False), stroke("#0a1214", 18))
+        shape(c, rrect(880, 385, 70, 26, 10), "#1b2629", ow=4)
+    return record(d)
+
+
+def witness_window(c, t, lit=1.0, glow=0.0):
+    x, y, w, h = WIN_X, WIN_Y, WIN_W, WIN_H
+    c.drawPath(rect(x - 10, y - 10, w + 20, h + 20), fill("#0a1316"))
+    c.drawPath(rect(x, y, w, h), skia.Paint(AntiAlias=True, Shader=lin((x, y), (x, y + h), ["#ffd79a", "#f0a85a"])))
+    # curtain
+    sway = math.sin(t * 1.3) * 6
+    c.drawPath(smooth_path([(x, y), (x + 70 + sway, y), (x + 50 + sway, y + h * 0.6), (x + 62, y + h), (x, y + h)], True, 0.3), fill("#a8543e"))
+    # silhouette (head + shoulders) at the window
+    sx = x + 140
+    c.drawPath(oval(sx, y + h - 30, 70, 60), fill("#1a1210"))
+    c.drawPath(circle(sx, y + h - 120, 42), fill("#1a1210"))
+    c.drawPath(rect(x - 10, y + h / 2 - 5, w + 20, 10), fill("#0a1316"))
+    c.drawPath(rect(x + w / 2 - 5, y - 10, 10, h + 20), fill("#0a1316"))
+    c.drawPath(rect(x - 40, y - 40, w + 80, h + 80), fill("#ffb860", 0.18 * lit + 0.25 * glow, blur=40, blend=skia.BlendMode.kPlus))
+
+
+def curb_load_set(c, t, cam, st):
+    """Pickup at the curb. st: lift(fn t->0..1 bag), lid(fn t->0..1), witness_view(bool), win_glow(fn)"""
+    cam.push(c, t, 0.6)
+    c.drawPicture(_pickup_bg())
+    witness_window(c, t, 1.0, st.get("win_glow", lambda t: 0.0)(t))
+    cam.pop(c)
+    cam.push(c, t, 1.0)
+    fx.light_cone(c, (935, 410), (520, 1500), (1360, 1500), "#ffd9a0", 0.2, 30)
+    lift = st.get("lift", lambda t: 1.0)(t)
+    lid = st.get("lid", lambda t: 0.0)(t)
+    wv = st.get("witness_view", False)
+    props.cab_side(c, CAB_X, CAB_Y, t, s=CAB_S, bob=False, trunk_open=lid, driver_in=True, driver_lit=0.8 if wv else 0.2,
+                   speed=0)
+    # passenger + bag (behind the trunk, left of the car)
+    px, py = CAB_X - 560, CAB_Y - 10
+    if lift < 1.0:
+        # bag path: ground -> chest -> over the trunk opening
+        k = anim.in_out_cubic(lift)
+        bx = px + 70 + 150 * k
+        by = py - 60 - 260 * math.sin(k * math.pi * 0.62)
+        if k > 0.75:
+            by = py - 60 - 240 + (k - 0.75) * 4 * 70
+        rot = -10 + 20 * k
+    pose = rig.base_pose(x=px, y=py, s=1.05, view="side", flip=1, t=t, seed=7, eye_shadow=1.0,
+                         ambient=("#060d10", 0.5 if wv else 0.2), lean=8)
+    if lift < 1.0:
+        dx, dy = (bx - px) / 1.05, (by - py) / 1.05
+        sho = rig.SHO_Y
+        pose["la"] = rig.ik(dx - 10, dy - sho, bend=-1)
+        pose["ra"] = rig.ik(dx + 30, dy - sho + 10, bend=-1)
+        pose["lean"] = 10 + 10 * math.sin(k * math.pi)
+    else:
+        pose.update(rig.idle(t, 7, 0.5))
+    PASS.draw(c, pose)
+    if lift < 1.0:
+        props.duffel(c, bx, by + 40, w=260, h=120, col="#1e2422", rot=rot)
+    if wv:
+        # from the witness's angle the passenger is lost in the shadow of the open lid
+        c.drawPath(oval(px + 40, py - 260, 200, 330), fill("#03080a", 0.75, blur=40))
+    cam.pop(c)
+    fx.rain(c, t, seed=41, n=150, speed=2300, angle=-10, length=70, a=0.33)
+    fx.splashes(c, t, rect=(0, 1440, W, 300))
+
+
+# =============================================================== DASH PHOTO (daughter)
+def child_portrait(c, x, y, s=1.0):
+    c.save(); c.translate(x, y); c.scale(s, s)
+    shape(c, rrect(-70, 60, 140, 140, 50), "#f2c94c", ow=5)          # yellow shirt
+    for side in (-1, 1):
+        shape(c, circle(side * 78, -40, 30), "#3a2a22", ow=5)        # pigtails
+        c.drawPath(circle(side * 60, -48, 9), fill("#e8384f"))
+    shape(c, circle(0, -10, 72), PAL["skin"], ow=5)
+    c.drawPath(smooth_path([(-66, -30), (-40, -78), (0, -88), (40, -78), (66, -30), (30, -60), (-30, -60)], True, 0.3), fill("#3a2a22"))
+    for ex in (-24, 24):
+        c.drawPath(oval(ex, -8, 7, 9), fill("ink"))
+    m = skia.Path(); m.moveTo(-18, 22); m.quadTo(0, 40, 18, 22)
+    c.drawPath(m, stroke("ink", 5))
+    c.drawPath(circle(-42, 14, 10), fill("#ff8fa8", 0.5))
+    c.drawPath(circle(42, 14, 10), fill("#ff8fa8", 0.5))
+    c.restore()
+
+
+def photo_set(c, t, cam, st):
+    cam.push(c, t, 0.4)
+    bg_grad(c, "#0d1c22", "#16323a")
+    props.draw_city(c, t, -700, y=-350, seed=2, blur=(34, 30), a=0.8, dark=0.3)
+    cam.pop(c)
+    cam.push(c, t, 1.0)
+    dash = smooth_path([(-800, 1050), (400, 980), (1400, 990), (2600, 1050), (2600, 2600), (-800, 2600)], True, 0.3)
+    c.drawPath(dash, skia.Paint(AntiAlias=True, Shader=lin((0, 980), (0, 1900), ["#1b2f35", "#0a1417"])))
+    c.drawPath(dash, stroke("ink", 8))
+    # speedometer edge (right)
+    c.drawPath(circle(1060, 1350, 230), fill("#081114"))
+    c.drawPath(circle(1060, 1350, 230), stroke("#2fb5a8", 5, 0.6))
+    for k in range(10):
+        a = math.radians(140 + k * 14)
+        c.drawPath(poly([(1060 + math.cos(a) * 190, 1350 + math.sin(a) * 190), (1060 + math.cos(a) * 220, 1350 + math.sin(a) * 220)], False), stroke("#9fd0c8", 6))
+    # polaroid
+    c.save(); c.translate(500, 1060); c.rotate(-7 + math.sin(t * 1.1) * 0.6)
+    c.drawPath(rrect(-210, -260, 420, 500, 8), fill("black", 0.5, blur=18))
+    shape(c, rrect(-200, -250, 400, 480, 6), "#f4efe3", ow=5)
+    ph = rrect(-170, -220, 340, 330, 4)
+    c.drawPath(ph, skia.Paint(AntiAlias=True, Shader=lin((0, -220), (0, 110), ["#9fd3d0", "#f6d79a"])))
+    c.save(); c.clipPath(ph, doAntiAlias=True)
+    c.drawPath(circle(110, -150, 50), fill("#fff1c2", 0.9))
+    child_portrait(c, 0, 10, 1.15)
+    c.restore()
+    c.drawPath(ph, stroke("ink", 3))
+    text(c, "Maya, age 7", 0, 190, 40, "#3a3330", "semi", align="center")
+    for tx, rot in ((-170, -30), (170, 30)):
+        c.save(); c.translate(tx, -250); c.rotate(rot)
+        c.drawPath(rect(-50, -16, 100, 32), fill("#efe6c2", 0.7))
+        c.restore()
+    c.restore()
+    soft_light(c, 900, 1350, 600, "#ff9e4a", 0.18)
+    light_sweep(c, t, 2.2, 0.16, region=(-300, 300, W + 300, 1900))
+    cam.pop(c)

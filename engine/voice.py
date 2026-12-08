@@ -32,6 +32,16 @@ def pitch_shift(a, factor):
     return np.interp(np.linspace(0, len(a) - 1, n), np.arange(len(a)), a).astype(np.float32)
 
 
+def radio_filter(a):
+    """Band-limit + light saturation + faint static: AM/dispatch radio sound."""
+    from scipy import signal
+    sos = signal.butter(4, [350, 3200], btype="band", fs=SR, output="sos")
+    y = signal.sosfilt(sos, a)
+    y = np.tanh(y * 3.0) / np.tanh(3.0)
+    y += np.random.default_rng(1).standard_normal(len(y)) * 0.012
+    return (y / (np.max(np.abs(y)) + 1e-9) * 0.8).astype(np.float32)
+
+
 def map_words(display, wwords, t0, t1):
     """Map display words onto whisper word timings. Exact count -> 1:1, else by character position."""
     if not wwords:
@@ -81,6 +91,8 @@ def build(story_dir, out_dir=None):
         assert sr == SR
         a = trim(np.asarray(a, np.float32))
         a = pitch_shift(a, vc.get("pitch"))
+        if vc.get("filter") == "radio":
+            a = radio_filter(a)
         dur = len(a) / SR
         a16 = np.interp(np.linspace(0, len(a) - 1, int(dur * 16000)), np.arange(len(a)), a).astype(np.float32)
         segs, _ = asr.transcribe(a16, word_timestamps=True, language="en")

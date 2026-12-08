@@ -2,3 +2,4 @@ models/
 __pycache__/
 build/**/*.wav
 build/**/*.parts/
+build/**/*_1080x1920.mp4
