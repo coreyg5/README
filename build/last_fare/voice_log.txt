@@ -1,0 +1,33 @@
+hook1         0.35-   6.02  heard: It's 2A, M, a stranger just dropped $50 ,000 on your passenger seat.
+load          6.32-   9.77  heard: Before he got in, he loaded something heavy into your trunk.
+hook2        10.17-  11.81  heard: All he wants is a ride.
+rules        12.61-  16.76  heard: 400 miles, one address, no phones, no stops.
+rent         17.16-  19.99  heard: You drive nights, your rent is three months late.
+photo        20.34-  22.54  heard: Your daughter's photo is taped to the dash.
+fix          22.94-  25.00  heard: 50 ,000 would fix everything.
+yes          25.25-  26.33  heard: So you say yes.
+phone        26.83-  30.49  heard: He makes you switch off your phone, then the dispatch radio.
+nobody       30.84-  32.60  heard: Now nobody knows where you are.
+stat1        33.05-  39.62  heard: That should scare you. Taxi drivers are murdered on the job at over 20 times the rate of other workers.
+thump        40.12-  43.10  heard: Mile 140, the bag in your trunk, moves.
+luggage      43.90-  45.11  heard: He says it's luggage.
+kick         45.51-  46.72  heard: Luggage doesn't kick.
+stateline    47.32-  49.85  heard: Mile 210, you cross the state line.
+gas          50.25-  54.59  heard: 12 miles of gas. The only station has a police car out front.
+keep1        55.04-  56.15  heard: He leans forward.
+keep2        56.45-  57.60  heard: Keep driving.
+sneak        58.40-  61.89  heard: You do, but when he looks away, you turn the radio back on.
+news         62.29-  69.44  heard: Police are searching for a yellow cab, plate 7, KX418. Witnesses say the driver forced a man into the trunk.
+plate        69.84-  70.62  heard: your plate.
+remember     71.32-  75.54  heard: You remember the pickup. He loaded the trunk while you sat behind the wheel.
+witness      75.94-  79.84  heard: Across the street, someone was watching. From there, it looked like you.
+stat2        80.34-  87.63  heard: Eyewitness mistakes played a role in 69 percent of wrongful convictions, later overturned by DNA.
+smile1       88.13-  90.01  heard: In the mirror, he finally smiles.
+smile2       90.36-  92.83  heard: Now you know why I paid so much.
+exit         93.73-  96.20  heard: Exit 9, Police Station, one mile.
+drive        96.65- 101.30  heard: Keep driving and the 50 grand is yours. So is the man in your trunk.
+stop        101.70- 107.85  heard: Pull in and you're the driver with a kidnapped man, a bag of cash, and witnesses who say it was you.
+federal     108.15- 111.00  heard: Across state lines, that's federal, up to life.
+ask         111.50- 114.62  heard: So, do you finish the drive or pull into the station?
+cta         115.02- 117.23  heard: Comment below, drive, or stop.
+TOTAL 118.83 s

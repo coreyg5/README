@@ -1,0 +1,337 @@
+{
+ "title": "THE LAST FARE",
+ "part": 1,
+ "version": 2,
+ "fictional": true,
+ "voices": {
+  "narrator": {
+   "voice": "am_michael",
+   "speed": 1.02,
+   "lang": "en-us"
+  },
+  "passenger": {
+   "voice": "am_onyx",
+   "speed": 0.88,
+   "lang": "en-us",
+   "pitch": 0.93
+  },
+  "radio": {
+   "voice": "am_adam",
+   "speed": 1.05,
+   "lang": "en-us",
+   "filter": "radio"
+  }
+ },
+ "lines": [
+  {
+   "id": "hook1",
+   "tts": "It's two A.M. A stranger just dropped fifty thousand dollars on your passenger seat.",
+   "text": "It's 2 a.m. A stranger just dropped $50,000 on your passenger seat.",
+   "keys": [
+    "$50,000"
+   ],
+   "pause": 0.3
+  },
+  {
+   "id": "load",
+   "tts": "Before he got in, he loaded something heavy into your trunk.",
+   "text": "Before he got in, he loaded something heavy into your trunk.",
+   "keys": [
+    "heavy",
+    "trunk."
+   ],
+   "pause": 0.4
+  },
+  {
+   "id": "hook2",
+   "tts": "All he wants... is a ride.",
+   "text": "All he wants... is a ride.",
+   "keys": [
+    "ride."
+   ],
+   "pause": 0.8
+  },
+  {
+   "id": "rules",
+   "tts": "Four hundred miles. One address. No phones. No stops.",
+   "text": "400 miles. One address. No phones. No stops.",
+   "keys": [
+    "400",
+    "No"
+   ],
+   "pause": 0.4
+  },
+  {
+   "id": "rent",
+   "tts": "You drive nights. Your rent is three months late.",
+   "text": "You drive nights. Your rent is 3 months late.",
+   "keys": [
+    "late."
+   ],
+   "pause": 0.35
+  },
+  {
+   "id": "photo",
+   "tts": "Your daughter's photo is taped to the dash.",
+   "text": "Your daughter's photo is taped to the dash.",
+   "keys": [
+    "daughter's"
+   ],
+   "pause": 0.4
+  },
+  {
+   "id": "fix",
+   "tts": "Fifty thousand would fix everything.",
+   "text": "$50,000 would fix everything.",
+   "keys": [
+    "everything."
+   ],
+   "pause": 0.25
+  },
+  {
+   "id": "yes",
+   "tts": "So you say yes.",
+   "text": "So you say yes.",
+   "keys": [
+    "yes."
+   ],
+   "pause": 0.5
+  },
+  {
+   "id": "phone",
+   "tts": "He makes you switch off your phone. Then, the dispatch radio.",
+   "text": "He makes you switch off your phone. Then, the dispatch radio.",
+   "keys": [
+    "phone.",
+    "radio."
+   ],
+   "pause": 0.35
+  },
+  {
+   "id": "nobody",
+   "tts": "Now nobody knows where you are.",
+   "text": "Now nobody knows where you are.",
+   "keys": [
+    "nobody"
+   ],
+   "pause": 0.45
+  },
+  {
+   "id": "stat1",
+   "tts": "That should scare you. Taxi drivers are murdered on the job at over twenty times the rate of other workers.",
+   "text": "That should scare you. Taxi drivers are murdered on the job at over 20 times the rate of other workers.",
+   "keys": [
+    "murdered",
+    "20",
+    "times"
+   ],
+   "pause": 0.5
+  },
+  {
+   "id": "thump",
+   "tts": "Mile one forty. The bag in your trunk... moves.",
+   "text": "Mile 140. The bag in your trunk... moves.",
+   "keys": [
+    "moves."
+   ],
+   "pause": 0.8
+  },
+  {
+   "id": "luggage",
+   "tts": "He says it's luggage.",
+   "text": "He says it's luggage.",
+   "keys": [
+    "luggage."
+   ],
+   "pause": 0.4
+  },
+  {
+   "id": "kick",
+   "tts": "Luggage doesn't kick.",
+   "text": "Luggage doesn't kick.",
+   "keys": [
+    "kick."
+   ],
+   "pause": 0.6
+  },
+  {
+   "id": "stateline",
+   "tts": "Mile two ten. You cross the state line.",
+   "text": "Mile 210. You cross the state line.",
+   "keys": [
+    "state",
+    "line."
+   ],
+   "pause": 0.4
+  },
+  {
+   "id": "gas",
+   "tts": "Twelve miles of gas. The only station has a police car out front.",
+   "text": "12 miles of gas. The only station has a police car out front.",
+   "keys": [
+    "12",
+    "police"
+   ],
+   "pause": 0.45
+  },
+  {
+   "id": "keep1",
+   "tts": "He leans forward.",
+   "text": "He leans forward.",
+   "keys": [],
+   "pause": 0.3
+  },
+  {
+   "id": "keep2",
+   "speaker": "passenger",
+   "tts": "Keep driving.",
+   "text": "\"Keep driving.\"",
+   "keys": [
+    "\"Keep",
+    "driving.\""
+   ],
+   "pause": 0.8
+  },
+  {
+   "id": "sneak",
+   "tts": "You do. But when he looks away, you turn the radio back on.",
+   "text": "You do. But when he looks away, you turn the radio back on.",
+   "keys": [
+    "radio",
+    "on."
+   ],
+   "pause": 0.4
+  },
+  {
+   "id": "news",
+   "speaker": "radio",
+   "tts": "Police are searching for a yellow cab, plate seven, K, X, four, one, eight. Witnesses say the driver forced a man into the trunk.",
+   "text": "\"Police are searching for a yellow cab, plate 7KX-418. Witnesses say the driver forced a man into the trunk.\"",
+   "keys": [
+    "7KX-418.",
+    "driver"
+   ],
+   "pause": 0.4
+  },
+  {
+   "id": "plate",
+   "tts": "Your plate.",
+   "text": "Your plate.",
+   "keys": [
+    "Your",
+    "plate."
+   ],
+   "pause": 0.7
+  },
+  {
+   "id": "remember",
+   "tts": "You remember the pickup. He loaded the trunk while you sat behind the wheel.",
+   "text": "You remember the pickup. He loaded the trunk while you sat behind the wheel.",
+   "keys": [
+    "pickup.",
+    "wheel."
+   ],
+   "pause": 0.4
+  },
+  {
+   "id": "witness",
+   "tts": "Across the street, someone was watching. From there... it looked like you.",
+   "text": "Across the street, someone was watching. From there... it looked like you.",
+   "keys": [
+    "watching.",
+    "you."
+   ],
+   "pause": 0.5
+  },
+  {
+   "id": "stat2",
+   "tts": "Eyewitness mistakes played a role in sixty nine percent of wrongful convictions later overturned by D.N.A.",
+   "text": "Eyewitness mistakes played a role in 69% of wrongful convictions later overturned by DNA.",
+   "keys": [
+    "69%",
+    "wrongful"
+   ],
+   "pause": 0.5
+  },
+  {
+   "id": "smile1",
+   "tts": "In the mirror, he finally smiles.",
+   "text": "In the mirror, he finally smiles.",
+   "keys": [
+    "smiles."
+   ],
+   "pause": 0.35
+  },
+  {
+   "id": "smile2",
+   "speaker": "passenger",
+   "tts": "Now you know why I paid so much.",
+   "text": "\"Now you know why I paid so much.\"",
+   "keys": [
+    "paid",
+    "much.\""
+   ],
+   "pause": 0.9
+  },
+  {
+   "id": "exit",
+   "tts": "Exit nine. Police station. One mile.",
+   "text": "Exit 9. Police station. One mile.",
+   "keys": [
+    "Police",
+    "station."
+   ],
+   "pause": 0.45
+  },
+  {
+   "id": "drive",
+   "tts": "Keep driving, and the fifty grand is yours. So is the man in your trunk.",
+   "text": "Keep driving, and the $50K is yours. So is the man in your trunk.",
+   "keys": [
+    "$50K",
+    "trunk."
+   ],
+   "pause": 0.4
+  },
+  {
+   "id": "stop",
+   "tts": "Pull in, and you're the driver with a kidnapped man, a bag of cash, and witnesses who say it was you.",
+   "text": "Pull in, and you're the driver with a kidnapped man, a bag of cash, and witnesses who say it was you.",
+   "keys": [
+    "kidnapped",
+    "you."
+   ],
+   "pause": 0.3
+  },
+  {
+   "id": "federal",
+   "tts": "Across state lines, that's federal. Up to life.",
+   "text": "Across state lines, that's federal. Up to life.",
+   "keys": [
+    "federal.",
+    "life."
+   ],
+   "pause": 0.5
+  },
+  {
+   "id": "ask",
+   "tts": "So... do you finish the drive, or pull into the station?",
+   "text": "So... do you finish the drive, or pull into the station?",
+   "keys": [
+    "drive,",
+    "station?"
+   ],
+   "pause": 0.4
+  },
+  {
+   "id": "cta",
+   "tts": "Comment below. Drive... or stop.",
+   "text": "Comment below: DRIVE or STOP.",
+   "keys": [
+    "DRIVE",
+    "STOP."
+   ],
+   "pause": 1.6
+  }
+ ]
+}
