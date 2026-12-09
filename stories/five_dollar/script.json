@@ -1,0 +1,167 @@
+{
+ "title": "THE FIVE-DOLLAR MORNING",
+ "version": 1,
+ "fictional": true,
+ "target_seconds": 60,
+ "voices": {
+  "narrator": {
+   "voice": "am_michael",
+   "speed": 1.15,
+   "lang": "en-us"
+  }
+ },
+ "lines": [
+  {
+   "id": "l01",
+   "tts": "Every morning, a woman found a brand-new five-dollar bill in her coat pocket.",
+   "text": "Every morning, a woman found a brand-new five-dollar bill in her coat pocket.",
+   "keys": [
+    "five-dollar"
+   ],
+   "pause": 0.14
+  },
+  {
+   "id": "l02",
+   "tts": "Crisp. Flat. Like it was printed that night.",
+   "text": "Crisp. Flat. Like it was printed that night.",
+   "keys": [
+    "printed"
+   ],
+   "pause": 0.14
+  },
+  {
+   "id": "l03",
+   "tts": "Day one, Rita figures she forgot it. By day ten, she stops asking questions.",
+   "text": "Day one, Rita figures she forgot it. By day ten, she stops asking questions.",
+   "keys": [],
+   "pause": 0.14
+  },
+  {
+   "id": "l04",
+   "tts": "She buys coffee with them. Bagels. A bus pass.",
+   "text": "She buys coffee with them. Bagels. A bus pass.",
+   "keys": [],
+   "pause": 0.14
+  },
+  {
+   "id": "l05",
+   "tts": "Her upstairs neighbor, Mr. Pell, just smiles: \"Somebody up there likes you.\"",
+   "text": "Her upstairs neighbor, Mr. Pell, just smiles: \"Somebody up there likes you.\"",
+   "keys": [
+    "upstairs"
+   ],
+   "pause": 0.14
+  },
+  {
+   "id": "l06",
+   "tts": "She checks the pockets at bedtime. Empty.",
+   "text": "She checks the pockets at bedtime. Empty.",
+   "keys": [
+    "Empty."
+   ],
+   "pause": 0.14
+  },
+  {
+   "id": "l07",
+   "tts": "She tapes them shut. Another five, and the tape's been stuck back down.",
+   "text": "She tapes them shut. Another five, and the tape's been stuck back down.",
+   "keys": [],
+   "pause": 0.14
+  },
+  {
+   "id": "l08",
+   "tts": "Then she notices every bill has the same tiny smudge on Lincoln's nose.",
+   "text": "Then she notices every bill has the same tiny smudge on Lincoln's nose.",
+   "keys": [
+    "smudge"
+   ],
+   "pause": 0.14
+  },
+  {
+   "id": "l09",
+   "tts": "So she films the coat hook by the front door.",
+   "text": "So she films the coat hook by the front door.",
+   "keys": [],
+   "pause": 0.14
+  },
+  {
+   "id": "l10",
+   "tts": "At three A.M., the mail slot creaks open, and a long metal grabber slips a bill into her pocket.",
+   "text": "At 3 a.m., the mail slot creaks open, and a long metal grabber slips a bill into her pocket.",
+   "keys": [
+    "grabber"
+   ],
+   "pause": 0.14
+  },
+  {
+   "id": "l11",
+   "tts": "Next morning, a knock. It's the police.",
+   "text": "Next morning, a knock. It's the police.",
+   "keys": [
+    "police."
+   ],
+   "pause": 0.14
+  },
+  {
+   "id": "l12",
+   "tts": "Every bill she spent was fake, and every shop had her on camera.",
+   "text": "Every bill she spent was fake, and every shop had her on camera.",
+   "keys": [
+    "fake,"
+   ],
+   "pause": 0.14
+  },
+  {
+   "id": "l13",
+   "tts": "You see, Mr. Pell had a printer in his basement.",
+   "text": "You see, Mr. Pell had a printer in his basement.",
+   "keys": [
+    "printer"
+   ],
+   "pause": 0.14
+  },
+  {
+   "id": "l14",
+   "tts": "Before spending his fakes, he needed to know which shops would actually check.",
+   "text": "Before spending his fakes, he needed to know which shops would actually check.",
+   "keys": [],
+   "pause": 0.14
+  },
+  {
+   "id": "l15",
+   "tts": "So Rita tested them for him.",
+   "text": "So Rita tested them for him.",
+   "keys": [
+    "tested"
+   ],
+   "pause": 0.14
+  },
+  {
+   "id": "l16",
+   "tts": "Every shop that took her five got a visit from Pell the next day, with a whole stack.",
+   "text": "Every shop that took her five got a visit from Pell the next day, with a whole stack.",
+   "keys": [
+    "stack."
+   ],
+   "pause": 0.14
+  },
+  {
+   "id": "l17",
+   "tts": "And the smudge? His printer was running low on ink.",
+   "text": "And the smudge? His printer was running low on ink.",
+   "keys": [
+    "ink."
+   ],
+   "pause": 0.14
+  },
+  {
+   "id": "l18",
+   "tts": "Somebody up there liked her, all right. From the apartment upstairs.",
+   "text": "Somebody up there liked her, all right. From the apartment upstairs.",
+   "keys": [
+    "upstairs."
+   ],
+   "pause": 0.14
+  }
+ ]
+}

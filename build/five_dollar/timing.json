@@ -1,0 +1,1421 @@
+{
+ "duration": 64.699,
+ "lines": [
+  {
+   "id": "l01",
+   "speaker": "narrator",
+   "start": 0.35,
+   "end": 4.658,
+   "text": "Every morning, a woman found a brand-new five-dollar bill in her coat pocket.",
+   "heard": "Every morning, a woman found a brand new $5 bill in her coat pocket.",
+   "words": [
+    {
+     "w": "Every",
+     "start": 0.35,
+     "end": 0.553,
+     "key": false
+    },
+    {
+     "w": "morning,",
+     "start": 0.553,
+     "end": 0.875,
+     "key": false
+    },
+    {
+     "w": "a",
+     "start": 0.875,
+     "end": 0.915,
+     "key": false
+    },
+    {
+     "w": "woman",
+     "start": 0.915,
+     "end": 1.473,
+     "key": false
+    },
+    {
+     "w": "found",
+     "start": 1.473,
+     "end": 1.674,
+     "key": false
+    },
+    {
+     "w": "a",
+     "start": 1.674,
+     "end": 1.728,
+     "key": false
+    },
+    {
+     "w": "brand-new",
+     "start": 1.728,
+     "end": 2.276,
+     "key": false
+    },
+    {
+     "w": "five-dollar",
+     "start": 2.276,
+     "end": 3.535,
+     "key": true
+    },
+    {
+     "w": "bill",
+     "start": 3.535,
+     "end": 3.868,
+     "key": false
+    },
+    {
+     "w": "in",
+     "start": 3.868,
+     "end": 3.936,
+     "key": false
+    },
+    {
+     "w": "her",
+     "start": 3.936,
+     "end": 4.063,
+     "key": false
+    },
+    {
+     "w": "coat",
+     "start": 4.063,
+     "end": 4.233,
+     "key": false
+    },
+    {
+     "w": "pocket.",
+     "start": 4.233,
+     "end": 4.47,
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "l02",
+   "speaker": "narrator",
+   "start": 4.798,
+   "end": 7.032,
+   "text": "Crisp. Flat. Like it was printed that night.",
+   "heard": "crisp flat like it was printed that night.",
+   "words": [
+    {
+     "w": "Crisp.",
+     "start": 4.798,
+     "end": 5.058,
+     "key": false
+    },
+    {
+     "w": "Flat.",
+     "start": 5.058,
+     "end": 5.498,
+     "key": false
+    },
+    {
+     "w": "Like",
+     "start": 5.498,
+     "end": 5.918,
+     "key": false
+    },
+    {
+     "w": "it",
+     "start": 5.918,
+     "end": 6.018,
+     "key": false
+    },
+    {
+     "w": "was",
+     "start": 6.018,
+     "end": 6.158,
+     "key": false
+    },
+    {
+     "w": "printed",
+     "start": 6.158,
+     "end": 6.398,
+     "key": true
+    },
+    {
+     "w": "that",
+     "start": 6.398,
+     "end": 6.658,
+     "key": false
+    },
+    {
+     "w": "night.",
+     "start": 6.658,
+     "end": 6.918,
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "l03",
+   "speaker": "narrator",
+   "start": 7.172,
+   "end": 11.944,
+   "text": "Day one, Rita figures she forgot it. By day ten, she stops asking questions.",
+   "heard": "Day one, Rita figures she forgot it. By day 10, she stops asking questions.",
+   "words": [
+    {
+     "w": "Day",
+     "start": 7.172,
+     "end": 7.332,
+     "key": false
+    },
+    {
+     "w": "one,",
+     "start": 7.332,
+     "end": 7.612,
+     "key": false
+    },
+    {
+     "w": "Rita",
+     "start": 7.812,
+     "end": 7.912,
+     "key": false
+    },
+    {
+     "w": "figures",
+     "start": 7.912,
+     "end": 8.212,
+     "key": false
+    },
+    {
+     "w": "she",
+     "start": 8.212,
+     "end": 8.492,
+     "key": false
+    },
+    {
+     "w": "forgot",
+     "start": 8.492,
+     "end": 8.832,
+     "key": false
+    },
+    {
+     "w": "it.",
+     "start": 8.832,
+     "end": 9.152,
+     "key": false
+    },
+    {
+     "w": "By",
+     "start": 9.492,
+     "end": 9.572,
+     "key": false
+    },
+    {
+     "w": "day",
+     "start": 9.572,
+     "end": 9.732,
+     "key": false
+    },
+    {
+     "w": "ten,",
+     "start": 9.732,
+     "end": 10.092,
+     "key": false
+    },
+    {
+     "w": "she",
+     "start": 10.392,
+     "end": 10.472,
+     "key": false
+    },
+    {
+     "w": "stops",
+     "start": 10.472,
+     "end": 10.772,
+     "key": false
+    },
+    {
+     "w": "asking",
+     "start": 10.772,
+     "end": 11.212,
+     "key": false
+    },
+    {
+     "w": "questions.",
+     "start": 11.212,
+     "end": 11.592,
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "l04",
+   "speaker": "narrator",
+   "start": 12.084,
+   "end": 15.0,
+   "text": "She buys coffee with them. Bagels. A bus pass.",
+   "heard": "She buys coffee with them, bagels a bus pass.",
+   "words": [
+    {
+     "w": "She",
+     "start": 12.084,
+     "end": 12.224,
+     "key": false
+    },
+    {
+     "w": "buys",
+     "start": 12.224,
+     "end": 12.484,
+     "key": false
+    },
+    {
+     "w": "coffee",
+     "start": 12.484,
+     "end": 12.884,
+     "key": false
+    },
+    {
+     "w": "with",
+     "start": 12.884,
+     "end": 13.084,
+     "key": false
+    },
+    {
+     "w": "them.",
+     "start": 13.084,
+     "end": 13.344,
+     "key": false
+    },
+    {
+     "w": "Bagels.",
+     "start": 13.784,
+     "end": 14.064,
+     "key": false
+    },
+    {
+     "w": "A",
+     "start": 14.064,
+     "end": 14.284,
+     "key": false
+    },
+    {
+     "w": "bus",
+     "start": 14.284,
+     "end": 14.464,
+     "key": false
+    },
+    {
+     "w": "pass.",
+     "start": 14.464,
+     "end": 14.764,
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "l05",
+   "speaker": "narrator",
+   "start": 15.14,
+   "end": 19.443,
+   "text": "Her upstairs neighbor, Mr. Pell, just smiles: \"Somebody up there likes you.\"",
+   "heard": "her upstairs neighbor, mister. Pell just smiles. Somebody up there likes you.",
+   "words": [
+    {
+     "w": "Her",
+     "start": 15.14,
+     "end": 15.26,
+     "key": false
+    },
+    {
+     "w": "upstairs",
+     "start": 15.26,
+     "end": 15.58,
+     "key": true
+    },
+    {
+     "w": "neighbor,",
+     "start": 15.58,
+     "end": 15.98,
+     "key": false
+    },
+    {
+     "w": "Mr.",
+     "start": 16.16,
+     "end": 16.4,
+     "key": false
+    },
+    {
+     "w": "Pell,",
+     "start": 16.8,
+     "end": 16.8,
+     "key": false
+    },
+    {
+     "w": "just",
+     "start": 16.8,
+     "end": 17.12,
+     "key": false
+    },
+    {
+     "w": "smiles:",
+     "start": 17.12,
+     "end": 17.58,
+     "key": false
+    },
+    {
+     "w": "\"Somebody",
+     "start": 18.22,
+     "end": 18.46,
+     "key": false
+    },
+    {
+     "w": "up",
+     "start": 18.46,
+     "end": 18.7,
+     "key": false
+    },
+    {
+     "w": "there",
+     "start": 18.7,
+     "end": 18.9,
+     "key": false
+    },
+    {
+     "w": "likes",
+     "start": 18.9,
+     "end": 19.14,
+     "key": false
+    },
+    {
+     "w": "you.\"",
+     "start": 19.14,
+     "end": 19.42,
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "l06",
+   "speaker": "narrator",
+   "start": 19.583,
+   "end": 21.988,
+   "text": "She checks the pockets at bedtime. Empty.",
+   "heard": "She checks the pockets at bedtime, empty.",
+   "words": [
+    {
+     "w": "She",
+     "start": 19.583,
+     "end": 19.743,
+     "key": false
+    },
+    {
+     "w": "checks",
+     "start": 19.743,
+     "end": 19.983,
+     "key": false
+    },
+    {
+     "w": "the",
+     "start": 19.983,
+     "end": 20.203,
+     "key": false
+    },
+    {
+     "w": "pockets",
+     "start": 20.203,
+     "end": 20.503,
+     "key": false
+    },
+    {
+     "w": "at",
+     "start": 20.503,
+     "end": 20.663,
+     "key": false
+    },
+    {
+     "w": "bedtime.",
+     "start": 20.663,
+     "end": 21.243,
+     "key": false
+    },
+    {
+     "w": "Empty.",
+     "start": 21.583,
+     "end": 21.763,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "l07",
+   "speaker": "narrator",
+   "start": 22.128,
+   "end": 25.939,
+   "text": "She tapes them shut. Another five, and the tape's been stuck back down.",
+   "heard": "She tapes them shut, another five and the tapes been stuck back down.",
+   "words": [
+    {
+     "w": "She",
+     "start": 22.128,
+     "end": 22.288,
+     "key": false
+    },
+    {
+     "w": "tapes",
+     "start": 22.288,
+     "end": 22.568,
+     "key": false
+    },
+    {
+     "w": "them",
+     "start": 22.568,
+     "end": 22.788,
+     "key": false
+    },
+    {
+     "w": "shut.",
+     "start": 22.788,
+     "end": 23.088,
+     "key": false
+    },
+    {
+     "w": "Another",
+     "start": 23.548,
+     "end": 23.768,
+     "key": false
+    },
+    {
+     "w": "five,",
+     "start": 23.768,
+     "end": 24.148,
+     "key": false
+    },
+    {
+     "w": "and",
+     "start": 24.148,
+     "end": 24.428,
+     "key": false
+    },
+    {
+     "w": "the",
+     "start": 24.428,
+     "end": 24.548,
+     "key": false
+    },
+    {
+     "w": "tape's",
+     "start": 24.548,
+     "end": 24.788,
+     "key": false
+    },
+    {
+     "w": "been",
+     "start": 24.788,
+     "end": 25.008,
+     "key": false
+    },
+    {
+     "w": "stuck",
+     "start": 25.008,
+     "end": 25.228,
+     "key": false
+    },
+    {
+     "w": "back",
+     "start": 25.228,
+     "end": 25.508,
+     "key": false
+    },
+    {
+     "w": "down.",
+     "start": 25.508,
+     "end": 25.848,
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "l08",
+   "speaker": "narrator",
+   "start": 26.079,
+   "end": 30.207,
+   "text": "Then she notices every bill has the same tiny smudge on Lincoln's nose.",
+   "heard": "then she notices every bill has the same, tiny smudge on Lincoln's nose.",
+   "words": [
+    {
+     "w": "Then",
+     "start": 26.079,
+     "end": 26.219,
+     "key": false
+    },
+    {
+     "w": "she",
+     "start": 26.219,
+     "end": 26.339,
+     "key": false
+    },
+    {
+     "w": "notices",
+     "start": 26.339,
+     "end": 26.659,
+     "key": false
+    },
+    {
+     "w": "every",
+     "start": 26.659,
+     "end": 27.099,
+     "key": false
+    },
+    {
+     "w": "bill",
+     "start": 27.099,
+     "end": 27.359,
+     "key": false
+    },
+    {
+     "w": "has",
+     "start": 27.359,
+     "end": 27.559,
+     "key": false
+    },
+    {
+     "w": "the",
+     "start": 27.559,
+     "end": 27.739,
+     "key": false
+    },
+    {
+     "w": "same",
+     "start": 27.739,
+     "end": 28.059,
+     "key": false
+    },
+    {
+     "w": "tiny",
+     "start": 28.299,
+     "end": 28.659,
+     "key": false
+    },
+    {
+     "w": "smudge",
+     "start": 28.659,
+     "end": 29.159,
+     "key": true
+    },
+    {
+     "w": "on",
+     "start": 29.159,
+     "end": 29.359,
+     "key": false
+    },
+    {
+     "w": "Lincoln's",
+     "start": 29.359,
+     "end": 29.739,
+     "key": false
+    },
+    {
+     "w": "nose.",
+     "start": 29.739,
+     "end": 29.919,
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "l09",
+   "speaker": "narrator",
+   "start": 30.347,
+   "end": 32.614,
+   "text": "So she films the coat hook by the front door.",
+   "heard": "So she films the coat hook by the front door.",
+   "words": [
+    {
+     "w": "So",
+     "start": 30.347,
+     "end": 30.487,
+     "key": false
+    },
+    {
+     "w": "she",
+     "start": 30.487,
+     "end": 30.647,
+     "key": false
+    },
+    {
+     "w": "films",
+     "start": 30.647,
+     "end": 30.887,
+     "key": false
+    },
+    {
+     "w": "the",
+     "start": 30.887,
+     "end": 31.127,
+     "key": false
+    },
+    {
+     "w": "coat",
+     "start": 31.127,
+     "end": 31.367,
+     "key": false
+    },
+    {
+     "w": "hook",
+     "start": 31.367,
+     "end": 31.607,
+     "key": false
+    },
+    {
+     "w": "by",
+     "start": 31.607,
+     "end": 31.867,
+     "key": false
+    },
+    {
+     "w": "the",
+     "start": 31.867,
+     "end": 32.007,
+     "key": false
+    },
+    {
+     "w": "front",
+     "start": 32.007,
+     "end": 32.167,
+     "key": false
+    },
+    {
+     "w": "door.",
+     "start": 32.167,
+     "end": 32.447,
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "l10",
+   "speaker": "narrator",
+   "start": 32.754,
+   "end": 38.696,
+   "text": "At 3 a.m., the mail slot creaks open, and a long metal grabber slips a bill into her pocket.",
+   "heard": "At 3 a .m., the male slot creaks open and a long metal grabber slips a bill into her pocket.",
+   "words": [
+    {
+     "w": "At",
+     "start": 32.754,
+     "end": 32.892,
+     "key": false
+    },
+    {
+     "w": "3",
+     "start": 32.892,
+     "end": 33.162,
+     "key": false
+    },
+    {
+     "w": "a.m.,",
+     "start": 33.162,
+     "end": 34.171,
+     "key": false
+    },
+    {
+     "w": "the",
+     "start": 34.171,
+     "end": 34.384,
+     "key": false
+    },
+    {
+     "w": "mail",
+     "start": 34.384,
+     "end": 34.621,
+     "key": false
+    },
+    {
+     "w": "slot",
+     "start": 34.621,
+     "end": 34.989,
+     "key": false
+    },
+    {
+     "w": "creaks",
+     "start": 34.989,
+     "end": 35.41,
+     "key": false
+    },
+    {
+     "w": "open,",
+     "start": 35.41,
+     "end": 35.853,
+     "key": false
+    },
+    {
+     "w": "and",
+     "start": 35.853,
+     "end": 36.171,
+     "key": false
+    },
+    {
+     "w": "a",
+     "start": 36.171,
+     "end": 36.266,
+     "key": false
+    },
+    {
+     "w": "long",
+     "start": 36.266,
+     "end": 36.505,
+     "key": false
+    },
+    {
+     "w": "metal",
+     "start": 36.505,
+     "end": 36.824,
+     "key": false
+    },
+    {
+     "w": "grabber",
+     "start": 36.824,
+     "end": 37.308,
+     "key": true
+    },
+    {
+     "w": "slips",
+     "start": 37.308,
+     "end": 37.565,
+     "key": false
+    },
+    {
+     "w": "a",
+     "start": 37.565,
+     "end": 37.725,
+     "key": false
+    },
+    {
+     "w": "bill",
+     "start": 37.725,
+     "end": 37.904,
+     "key": false
+    },
+    {
+     "w": "into",
+     "start": 37.904,
+     "end": 38.122,
+     "key": false
+    },
+    {
+     "w": "her",
+     "start": 38.122,
+     "end": 38.296,
+     "key": false
+    },
+    {
+     "w": "pocket.",
+     "start": 38.296,
+     "end": 38.494,
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "l11",
+   "speaker": "narrator",
+   "start": 38.836,
+   "end": 40.94,
+   "text": "Next morning, a knock. It's the police.",
+   "heard": "Next morning, a knock. It's the police.",
+   "words": [
+    {
+     "w": "Next",
+     "start": 38.836,
+     "end": 39.056,
+     "key": false
+    },
+    {
+     "w": "morning,",
+     "start": 39.056,
+     "end": 39.396,
+     "key": false
+    },
+    {
+     "w": "a",
+     "start": 39.576,
+     "end": 39.576,
+     "key": false
+    },
+    {
+     "w": "knock.",
+     "start": 39.576,
+     "end": 39.876,
+     "key": false
+    },
+    {
+     "w": "It's",
+     "start": 40.176,
+     "end": 40.276,
+     "key": false
+    },
+    {
+     "w": "the",
+     "start": 40.276,
+     "end": 40.376,
+     "key": false
+    },
+    {
+     "w": "police.",
+     "start": 40.376,
+     "end": 40.616,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "l12",
+   "speaker": "narrator",
+   "start": 41.08,
+   "end": 44.603,
+   "text": "Every bill she spent was fake, and every shop had her on camera.",
+   "heard": "Every bill she spent was fake and every shop had her on camera.",
+   "words": [
+    {
+     "w": "Every",
+     "start": 41.08,
+     "end": 41.34,
+     "key": false
+    },
+    {
+     "w": "bill",
+     "start": 41.34,
+     "end": 41.56,
+     "key": false
+    },
+    {
+     "w": "she",
+     "start": 41.56,
+     "end": 41.72,
+     "key": false
+    },
+    {
+     "w": "spent",
+     "start": 41.72,
+     "end": 41.96,
+     "key": false
+    },
+    {
+     "w": "was",
+     "start": 41.96,
+     "end": 42.12,
+     "key": false
+    },
+    {
+     "w": "fake,",
+     "start": 42.12,
+     "end": 42.44,
+     "key": true
+    },
+    {
+     "w": "and",
+     "start": 42.44,
+     "end": 42.96,
+     "key": false
+    },
+    {
+     "w": "every",
+     "start": 42.96,
+     "end": 43.24,
+     "key": false
+    },
+    {
+     "w": "shop",
+     "start": 43.24,
+     "end": 43.54,
+     "key": false
+    },
+    {
+     "w": "had",
+     "start": 43.54,
+     "end": 43.82,
+     "key": false
+    },
+    {
+     "w": "her",
+     "start": 43.82,
+     "end": 43.96,
+     "key": false
+    },
+    {
+     "w": "on",
+     "start": 43.96,
+     "end": 44.14,
+     "key": false
+    },
+    {
+     "w": "camera.",
+     "start": 44.14,
+     "end": 44.42,
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "l13",
+   "speaker": "narrator",
+   "start": 44.743,
+   "end": 47.329,
+   "text": "You see, Mr. Pell had a printer in his basement.",
+   "heard": "You see, Mr. Pell had a printer in his basement.",
+   "words": [
+    {
+     "w": "You",
+     "start": 44.743,
+     "end": 44.883,
+     "key": false
+    },
+    {
+     "w": "see,",
+     "start": 44.883,
+     "end": 45.123,
+     "key": false
+    },
+    {
+     "w": "Mr.",
+     "start": 45.423,
+     "end": 45.423,
+     "key": false
+    },
+    {
+     "w": "Pell",
+     "start": 45.883,
+     "end": 45.963,
+     "key": false
+    },
+    {
+     "w": "had",
+     "start": 45.963,
+     "end": 46.163,
+     "key": false
+    },
+    {
+     "w": "a",
+     "start": 46.163,
+     "end": 46.283,
+     "key": false
+    },
+    {
+     "w": "printer",
+     "start": 46.283,
+     "end": 46.463,
+     "key": true
+    },
+    {
+     "w": "in",
+     "start": 46.463,
+     "end": 46.683,
+     "key": false
+    },
+    {
+     "w": "his",
+     "start": 46.683,
+     "end": 46.823,
+     "key": false
+    },
+    {
+     "w": "basement.",
+     "start": 46.823,
+     "end": 47.083,
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "l14",
+   "speaker": "narrator",
+   "start": 47.469,
+   "end": 51.239,
+   "text": "Before spending his fakes, he needed to know which shops would actually check.",
+   "heard": "Before spending his fakes, he needed to know which shops would actually check.",
+   "words": [
+    {
+     "w": "Before",
+     "start": 47.469,
+     "end": 47.689,
+     "key": false
+    },
+    {
+     "w": "spending",
+     "start": 47.689,
+     "end": 47.989,
+     "key": false
+    },
+    {
+     "w": "his",
+     "start": 47.989,
+     "end": 48.249,
+     "key": false
+    },
+    {
+     "w": "fakes,",
+     "start": 48.249,
+     "end": 48.689,
+     "key": false
+    },
+    {
+     "w": "he",
+     "start": 48.969,
+     "end": 49.109,
+     "key": false
+    },
+    {
+     "w": "needed",
+     "start": 49.109,
+     "end": 49.309,
+     "key": false
+    },
+    {
+     "w": "to",
+     "start": 49.309,
+     "end": 49.489,
+     "key": false
+    },
+    {
+     "w": "know",
+     "start": 49.489,
+     "end": 49.649,
+     "key": false
+    },
+    {
+     "w": "which",
+     "start": 49.649,
+     "end": 49.849,
+     "key": false
+    },
+    {
+     "w": "shops",
+     "start": 49.849,
+     "end": 50.189,
+     "key": false
+    },
+    {
+     "w": "would",
+     "start": 50.189,
+     "end": 50.409,
+     "key": false
+    },
+    {
+     "w": "actually",
+     "start": 50.409,
+     "end": 50.869,
+     "key": false
+    },
+    {
+     "w": "check.",
+     "start": 50.869,
+     "end": 51.169,
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "l15",
+   "speaker": "narrator",
+   "start": 51.379,
+   "end": 53.004,
+   "text": "So Rita tested them for him.",
+   "heard": "so Rita tested them for him.",
+   "words": [
+    {
+     "w": "So",
+     "start": 51.379,
+     "end": 51.599,
+     "key": false
+    },
+    {
+     "w": "Rita",
+     "start": 51.599,
+     "end": 51.859,
+     "key": false
+    },
+    {
+     "w": "tested",
+     "start": 51.859,
+     "end": 52.239,
+     "key": true
+    },
+    {
+     "w": "them",
+     "start": 52.239,
+     "end": 52.499,
+     "key": false
+    },
+    {
+     "w": "for",
+     "start": 52.499,
+     "end": 52.699,
+     "key": false
+    },
+    {
+     "w": "him.",
+     "start": 52.699,
+     "end": 52.879,
+     "key": false
+    }
+   ]
+  },
+  {
+   "id": "l16",
+   "speaker": "narrator",
+   "start": 53.144,
+   "end": 57.615,
+   "text": "Every shop that took her five got a visit from Pell the next day, with a whole stack.",
+   "heard": "Every shop that took her five got a visit from Pell the next day with a whole staff.",
+   "words": [
+    {
+     "w": "Every",
+     "start": 53.144,
+     "end": 53.404,
+     "key": false
+    },
+    {
+     "w": "shop",
+     "start": 53.404,
+     "end": 53.724,
+     "key": false
+    },
+    {
+     "w": "that",
+     "start": 53.724,
+     "end": 53.964,
+     "key": false
+    },
+    {
+     "w": "took",
+     "start": 53.964,
+     "end": 54.104,
+     "key": false
+    },
+    {
+     "w": "her",
+     "start": 54.104,
+     "end": 54.284,
+     "key": false
+    },
+    {
+     "w": "five",
+     "start": 54.284,
+     "end": 54.604,
+     "key": false
+    },
+    {
+     "w": "got",
+     "start": 54.604,
+     "end": 54.844,
+     "key": false
+    },
+    {
+     "w": "a",
+     "start": 54.844,
+     "end": 54.984,
+     "key": false
+    },
+    {
+     "w": "visit",
+     "start": 54.984,
+     "end": 55.144,
+     "key": false
+    },
+    {
+     "w": "from",
+     "start": 55.144,
+     "end": 55.444,
+     "key": false
+    },
+    {
+     "w": "Pell",
+     "start": 55.444,
+     "end": 55.664,
+     "key": false
+    },
+    {
+     "w": "the",
+     "start": 55.664,
+     "end": 55.864,
+     "key": false
+    },
+    {
+     "w": "next",
+     "start": 55.864,
+     "end": 56.064,
+     "key": false
+    },
+    {
+     "w": "day,",
+     "start": 56.064,
+     "end": 56.424,
+     "key": false
+    },
+    {
+     "w": "with",
+     "start": 56.424,
+     "end": 56.884,
+     "key": false
+    },
+    {
+     "w": "a",
+     "start": 56.884,
+     "end": 56.984,
+     "key": false
+    },
+    {
+     "w": "whole",
+     "start": 56.984,
+     "end": 57.224,
+     "key": false
+    },
+    {
+     "w": "stack.",
+     "start": 57.224,
+     "end": 57.524,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "l17",
+   "speaker": "narrator",
+   "start": 57.755,
+   "end": 60.655,
+   "text": "And the smudge? His printer was running low on ink.",
+   "heard": "and the smudge, his printer was running low on ink.",
+   "words": [
+    {
+     "w": "And",
+     "start": 57.755,
+     "end": 57.875,
+     "key": false
+    },
+    {
+     "w": "the",
+     "start": 57.875,
+     "end": 57.955,
+     "key": false
+    },
+    {
+     "w": "smudge?",
+     "start": 57.955,
+     "end": 58.475,
+     "key": false
+    },
+    {
+     "w": "His",
+     "start": 58.755,
+     "end": 58.915,
+     "key": false
+    },
+    {
+     "w": "printer",
+     "start": 58.915,
+     "end": 59.255,
+     "key": false
+    },
+    {
+     "w": "was",
+     "start": 59.255,
+     "end": 59.455,
+     "key": false
+    },
+    {
+     "w": "running",
+     "start": 59.455,
+     "end": 59.715,
+     "key": false
+    },
+    {
+     "w": "low",
+     "start": 59.715,
+     "end": 59.995,
+     "key": false
+    },
+    {
+     "w": "on",
+     "start": 59.995,
+     "end": 60.275,
+     "key": false
+    },
+    {
+     "w": "ink.",
+     "start": 60.275,
+     "end": 60.475,
+     "key": true
+    }
+   ]
+  },
+  {
+   "id": "l18",
+   "speaker": "narrator",
+   "start": 60.795,
+   "end": 64.559,
+   "text": "Somebody up there liked her, all right. From the apartment upstairs.",
+   "heard": "somebody up there liked her all right from the apartment upstairs.",
+   "words": [
+    {
+     "w": "Somebody",
+     "start": 60.795,
+     "end": 61.195,
+     "key": false
+    },
+    {
+     "w": "up",
+     "start": 61.195,
+     "end": 61.415,
+     "key": false
+    },
+    {
+     "w": "there",
+     "start": 61.415,
+     "end": 61.635,
+     "key": false
+    },
+    {
+     "w": "liked",
+     "start": 61.635,
+     "end": 61.875,
+     "key": false
+    },
+    {
+     "w": "her,",
+     "start": 61.875,
+     "end": 62.095,
+     "key": false
+    },
+    {
+     "w": "all",
+     "start": 62.095,
+     "end": 62.335,
+     "key": false
+    },
+    {
+     "w": "right.",
+     "start": 62.335,
+     "end": 62.635,
+     "key": false
+    },
+    {
+     "w": "From",
+     "start": 62.635,
+     "end": 63.175,
+     "key": false
+    },
+    {
+     "w": "the",
+     "start": 63.175,
+     "end": 63.335,
+     "key": false
+    },
+    {
+     "w": "apartment",
+     "start": 63.335,
+     "end": 63.755,
+     "key": false
+    },
+    {
+     "w": "upstairs.",
+     "start": 63.755,
+     "end": 64.215,
+     "key": true
+    }
+   ]
+  }
+ ]
+}
