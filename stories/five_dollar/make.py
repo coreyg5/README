@@ -4,6 +4,11 @@ python -m stories.five_dollar.make sheets          # character sheets -> build/f
 python -m stories.five_dollar.make still T         # full-size still at time T
 python -m stories.five_dollar.make voicetest       # Kokoro pace test: first 3 lines + total length
 python -m stories.five_dollar.make voice           # full narration + word timings
+python -m stories.five_dollar.make audio           # SFX + sly score + mix -> build/five_dollar/mix.wav
+python -m stories.five_dollar.make contact         # two 16-frame contact sheets
+python -m stories.five_dollar.make clip T0 T1 NAME # low-res excerpt with audio
+python -m stories.five_dollar.make draft           # 540x960 low-res draft with audio
+python -m stories.five_dollar.make final           # 1080x1920 H.264 CRF 17 + AAC
 """
 import json
 import os
@@ -58,6 +63,30 @@ def main(cmd, *args):
     elif cmd == "voice":
         from engine import voice
         voice.build(HERE)
+    elif cmd == "audio":
+        import importlib
+        from engine import audio_bright
+        st = importlib.import_module(MOD).build()
+        out = os.path.join(B, "mix.wav")
+        audio_bright.mix(st.duration, os.path.join(B, "narration.wav"), st.cues(), st.audio_plan, out)
+        print("audio ->", out)
+    elif cmd == "contact":
+        import importlib
+        from engine import contact
+        d = importlib.import_module(MOD).build().duration
+        a = [round(0.6 + i * (d / 2) / 16, 2) for i in range(16)]
+        b = [round(d / 2 + 0.6 + i * (d / 2) / 16, 2) for i in range(16)]
+        contact.contact(MOD, a, os.path.join(PV, "contact_sheet_1.png"))
+        contact.contact(MOD, b, os.path.join(PV, "contact_sheet_2.png"))
+        print("contact ->", PV)
+    elif cmd == "clip":
+        t0, t1, name = float(args[0]), float(args[1]), args[2]
+        core.render(MOD, os.path.join(PV, f"{name}.mp4"), scale=0.5, crf=21, t0=t0, t1=t1, audio=os.path.join(B, "mix.wav"))
+    elif cmd == "draft":
+        core.render(MOD, os.path.join(B, "draft_540x960.mp4"), scale=0.5, crf=22, audio=os.path.join(B, "mix.wav"))
+    elif cmd == "final":
+        core.render(MOD, os.path.join(B, "five_dollar_morning_1080x1920.mp4"), scale=1.0, crf=17, preset="slow",
+                    audio=os.path.join(B, "mix.wav"))
 
 
 if __name__ == "__main__":
