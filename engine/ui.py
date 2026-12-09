@@ -440,3 +440,19 @@ def tracking_box(c, t, t0, cx, cy, w, h, label, col="#ffcf40"):
     for (px, py, dx, dy) in ((x0, y0, 1, 1), (x1, y0, -1, 1), (x0, y1, 1, -1), (x1, y1, -1, -1)):
         c.drawPath(poly([(px, py + dy * L), (px, py), (px + dx * L, py)], False), stroke(col, 6, a, cap="square", join="miter"))
     label_pill(c, label, cx, y0 - 22, a=a, bg=col, fg="#141414", size=26)
+
+
+# ---- checker: text on these cards sits on its own dark backing panel
+def _as_panel(fn):
+    import functools
+    from . import check
+
+    @functools.wraps(fn)
+    def wrapped(*a, **k):
+        with check.layer("panel"):
+            return fn(*a, **k)
+    return wrapped
+
+
+for _n in ("fact_card", "grid_card", "alert_bar", "decision_cards"):
+    globals()[_n] = _as_panel(globals()[_n])

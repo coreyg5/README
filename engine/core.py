@@ -9,7 +9,7 @@ import time
 import numpy as np
 import skia
 
-from . import anim, fx
+from . import anim, check, fx
 from .anim import Track, prog, clamp, in_out_cubic, out_cubic
 from .gfx import W, H, fill
 
@@ -65,6 +65,7 @@ class Cam:
     def push(self, c, t, depth=1.0):
         """Enter camera space for a layer at the given parallax depth (0 = static, 1 = subject plane)."""
         x, y, z, r = self.state(t)
+        check.cam_state(self, (x, y, z, r), depth)
         c.save()
         c.translate(self.cx, self.cy)
         c.rotate(r * min(1, depth))
@@ -99,12 +100,13 @@ class Shot:
 
 def blurred(c, draw_fn, sigma=14, dim=0.55):
     """Draw something blurred + dimmed (backdrop for info cards)."""
-    if sigma > 0.3:
-        c.saveLayer(None, skia.Paint(ImageFilter=skia.ImageFilters.Blur(sigma, sigma)))
-        draw_fn(c)
-        c.restore()
-    else:
-        draw_fn(c)
+    with check.mute():  # backdrop only: not checked as layout
+        if sigma > 0.3:
+            c.saveLayer(None, skia.Paint(ImageFilter=skia.ImageFilters.Blur(sigma, sigma)))
+            draw_fn(c)
+            c.restore()
+        else:
+            draw_fn(c)
     fx.darken(c, dim)
 
 
@@ -131,7 +133,7 @@ class Story:
         if i > 0 and dur > 0 and lt < dur and kind != "cut":
             prev = self.shots[i - 1]
             k = in_out_cubic(lt / dur)
-            if kind == "fade":
+            if kind in ("fade", "dissolve"):
                 prev.draw(c, t)
                 c.saveLayer(None, skia.Paint(Alphaf=k))
                 sh.draw(c, t)
@@ -181,7 +183,8 @@ class Story:
         if self.post:
             self.post(c, t)
         if self.overlay:
-            self.overlay(c, t)
+            with check.layer("overlay"):
+                self.overlay(c, t)
 
     def cues(self):
         out = []

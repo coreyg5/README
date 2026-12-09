@@ -259,6 +259,9 @@ def text(c, s, x, y, size, col="white", name="xbold", align="left", a=1.0, track
         p = stroke(outline, ow, a)
         _draw(p)
     _draw(fill(col, a))
+    from . import check
+    if check.active() and a >= 0.15:
+        check.add(c, "text", x, y - size * 0.8, x + w, y + size * 0.25, s)
     return w
 
 

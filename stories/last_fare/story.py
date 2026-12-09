@@ -13,6 +13,7 @@ import skia
 
 from engine import anim, fx, props, rig, ui
 from engine.anim import Track, prog, clamp, out_cubic, out_back, in_out_cubic, in_out_sine, out_expo, spring, noise
+from engine.camera import Take
 from engine.core import Cam, Shot, Story, Timing, blurred, static_cam, ROOT
 from engine.gfx import W, H, fill, stroke, text, rrect, circle, poly, rect, lin
 from . import sets
@@ -49,9 +50,11 @@ def build():
     # ================================================================== HOOK
     # 1 cash drop ------------------------------------------------------------
     t_drop = w("hook1", "dropped") - 0.05
-    cam1 = Cam(x=Track([(0, 20), (cut("load"), -10, in_out_sine)]), y=Track([(0, -20), (cut("load"), 20, in_out_sine)]),
-               z=Track([(0, 1.12), (t_drop, 1.17, in_out_sine), (t_drop + 0.5, 1.24, out_cubic), (cut("load"), 1.28)]),
-               shake=lambda t: 0.5 * math.exp(-8 * max(0, t - t_drop - 0.42)) if t > t_drop + 0.42 else 0)
+    cam1 = Take(0, dict(x=-40, y=40, z=1.12), beats=[
+        (w("hook1", "stranger"), dict(x=170, y=-30, z=1.55), 0.8),       # push in on the stranger
+        (w("hook1", "$50"), dict(x=20, y=250, z=1.5), 0.6),               # follow the cash down to the seat
+        (w("hook1", "passenger"), dict(x=0, y=120, z=1.22), 0.9)],       # pull back: you + him + the money
+                shake=lambda t: 0.5 * math.exp(-8 * max(0, t - t_drop - 0.42)) if t > t_drop + 0.42 else 0)
     reach = lambda t: 0.7 * clamp((t - t_drop + 0.9) / 0.5) * (1 - clamp((t - t_drop - 0.3) / 0.6))
     add("cash_drop", 0, cut("load"), lambda c, lt, t: sets.cab_side_set(c, t, cam1, dict(drop_t=t_drop, pass_lean=reach)),
         cues=[(t_drop + 0.42, "thud", 0.9), (t_drop + 0.42, "boom", 0.5)])
@@ -60,18 +63,21 @@ def build():
     a2 = cut("load")
     t_heavy = w("load", "heavy")
     t_slam = w("load", "trunk") + 0.15
-    cam2 = Cam(x=Track([(a2, -120), (cut("hook2"), -60, in_out_sine)]), y=Track([(a2, 260), (cut("hook2"), 230)]),
-               z=Track([(a2, 1.15), (cut("hook2"), 1.22, in_out_sine)]),
-               shake=lambda t: 0.6 * math.exp(-9 * (t - t_slam)) if t > t_slam else 0)
+    cam2 = Take(a2, dict(x=-120, y=250, z=1.15), beats=[
+        (w("load", "loaded"), dict(x=-150, y=330, z=1.38), 0.8),         # push in on the bag
+        (t_slam, dict(x=-60, y=230, z=1.2), 0.9)],                       # pull back on the slam: the window is in
+                shake=lambda t: 0.6 * math.exp(-9 * (t - t_slam)) if t > t_slam else 0)
     lift2 = lambda t: prog(t, a2 + 0.2, t_slam - 0.35)
     lid2 = lambda t: 1.0 if t < t_slam - 0.15 else 1 - out_cubic(prog(t, t_slam - 0.15, t_slam))
     load_draw = lambda c, t, cam, **kw: sets.curb_load_set(c, t, cam, dict(lift=lift2, lid=lid2, **kw))
-    add("load_trunk", a2, cut("hook2"), lambda c, lt, t: load_draw(c, t, cam2), tin=("whip", 0.28),
+    add("load_trunk", a2, cut("hook2"), lambda c, lt, t: load_draw(c, t, cam2), tin=("dissolve", 0.15),
         cues=[(a2, "whoosh", 0.6), (t_heavy - 0.2, "leather", 0.6), (t_slam, "trunk_thump", 1.0)])
 
     # 3 mirror snap -------------------------------------------------------------
     a3 = cut("hook2")
-    cam3 = Cam(z=Track([(a3, 0.95), (a3 + 0.35, 1.2, out_expo), (cut("rules"), 1.27, in_out_sine)]), y=Track([(a3, -110)]))
+    cam3 = Take(a3, dict(x=0, y=-110, z=1.0), beats=[
+        (w("hook2", "wants"), dict(z=1.24), 0.35),
+        (w("hook2", "ride"), dict(z=1.34, y=-130), 0.6)], clamp_edges=False)
     add("mirror_snap", a3, cut("rules"), lambda c, lt, t: sets.mirror_set(c, t, cam3, dict(
         tilt=lambda t: -6 * out_cubic(prog(t, a3 + 0.5, a3 + 1.6)), shadow=lambda t: 1.0)),
         tin=("flash", 0.12), cues=[(a3, "whoosh", 0.7), (a3 + 0.15, "sub", 0.7)])
@@ -80,7 +86,11 @@ def build():
     # 4 map + rules ---------------------------------------------------------------
     a4 = cut("rules")
     t_400, t_addr, t_phn, t_stp = w("rules", "400"), w("rules", "one"), w("rules", "phones"), w("rules", "stops")
-    cam4 = Cam(z=Track([(a4, 1.0), (cut("rent"), 1.08)]), y=Track([(a4, 0), (cut("rent"), -40)]), r=Track([(a4, -1.5), (cut("rent"), 1.0)]))
+    cam4 = Take(a4, dict(x=0, y=0, z=1.0, r=-1.5), beats=[
+        (t_400, dict(z=1.08, y=-50), 0.6),
+        (t_addr, dict(z=1.13, y=-90, r=0.0), 0.7),     # pin label below the HUD tag, PICKUP label above the captions
+        (t_phn, dict(z=1.17, y=-95), 0.6),
+        (t_stp, dict(z=1.2, y=-95, r=1.0), 0.6)], creep=0.012, clamp_edges=False)
 
     def map_fn(c, lt, t):
         sets.map_set(c, t, cam4, dict(route=lambda t: out_cubic(prog(t, t_400 - 0.2, t_400 + 1.6)),

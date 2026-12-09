@@ -1,0 +1,35 @@
+== camera / edit stats ==
+  seconds       122.03
+  shots         28
+  avg_shot      4.36
+  edits         {'cut': 12, 'dissolve': 2, 'whip': 5, 'other': 8}
+  moving_10     28
+  drifting_2    57
+  fast_60       5
+  median_speed  3.1
+  (reference: avg shot ~4.2 s, moving>10%/s 77 %, drifting>2%/s 97 %)
+== issues ==
+  warn HEAD_CUT           2.10- 58.27s   108 fr  YOU head
+  FAIL TEXT_ON_CHAR      18.73- 20.50s    54 fr  "$#" x YOU
+  FAIL TEXT_ON_CHAR      19.63- 20.50s    27 fr  "# MONTHS LATE" x YOU
+  FAIL TEXT_ON_CHAR      20.23- 20.50s     9 fr  "Maya, age #" x YOU
+  FAIL TEXT_ON_VEHICLE   25.13- 25.27s     5 fr  "$#" x cab
+  FAIL TEXT_ON_CAPTION   33.13- 33.13s     1 fr  "HIGHER" x caption
+  FAIL TEXT_ON_CAPTION   33.17- 33.17s     1 fr  "Source: OSHA fact sheet, # (#-# data)" x caption
+  FAIL TEXT_ON_CHAR      59.43- 60.37s    29 fr  "NOT WATCHING" x PASSENGER
+  warn HEAD_CUT          73.80- 93.77s   132 fr  PASSENGER head
+  FAIL TEXT_ON_CAPTION   80.50- 80.50s     1 fr  "Source: Innocence Project (# of # DNA exonerations)" x caption
+  FAIL TEXT_ON_VEHICLE   98.03-111.77s   413 fr  "+$#" x cab (rear)
+  FAIL TEXT_ON_VEHICLE  101.83-111.77s   299 fr  "KEEP DRIVING" x cab (rear)
+  FAIL TEXT_ON_VEHICLE  103.60-111.77s   246 fr  "KIDNAPPED MAN" x cab (rear)
+  FAIL TEXT_ON_VEHICLE  109.60-111.77s    66 fr  "FEDERAL  -  UP TO LIFE" x cab (rear)
+  FAIL TEXT_ON_VEHICLE  111.53-111.63s     8 fr  "WHAT DO YOU DO?" x cab (rear)
+  FAIL TEXT_ON_HUD      111.57-111.60s     2 fr  "KEEP DRIVING"
+  FAIL TEXT_ON_HUD      111.63-111.77s     5 fr  "+$#"
+  FAIL TEXT_ON_CAPTION  112.27-112.27s     1 fr  "DRIVE" x caption
+  FAIL TEXT_ON_CAPTION  112.27-112.27s     1 fr  "FINISH THE RIDE" x caption
+  FAIL TEXT_ON_CAPTION  112.27-112.27s     1 fr  "KEEP THE $#K" x caption
+  FAIL TEXT_ON_CAPTION  112.43-112.43s     1 fr  "STOP" x caption
+  FAIL TEXT_ON_CAPTION  112.43-112.43s     1 fr  "PULL INTO" x caption
+  FAIL TEXT_ON_CAPTION  112.47-112.47s     1 fr  "THE STATION" x caption
+== hard-gate frames: 1172 ==

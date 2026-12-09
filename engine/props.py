@@ -137,11 +137,18 @@ def wheel(c, x, y, r, t, speed=1.0):
     c.drawPath(circle(x, y, r * 0.16), fill("#2a3134"))
 
 
+def _veh(c, l, t, r, b, name):
+    from . import check
+    if check.active():
+        check.add(c, "vehicle", l, t, r, b, name)
+
+
 def cab_side(c, x, y, t, s=1.0, speed=1.0, lights=True, bob=True, dark=0.0, sign_on=1.0, trunk_open=0.0, driver_in=False, driver_lit=0.0):
     """Side view sedan facing right. (x, y) = ground point under car centre."""
     c.save()
     c.translate(x, y)
     c.scale(s, s)
+    _veh(c, -432, -280, 432, 10, "cab")
     b = (math.sin(t * 9) * 2.5 + anim.noise(t * 3, 4) * 3) if bob else 0
     # shadow
     c.drawPath(oval(0, 4, 420, 26), fill("black", 0.55, blur=12))
@@ -209,6 +216,7 @@ def cab_rear(c, x, y, t, s=1.0, trunk_jolt=0.0, plate="7KX-418", brake=0.0, dark
     c.save()
     c.translate(x, y)
     c.scale(s, s)
+    _veh(c, -400, -475, 400, 10, "cab (rear)")
     b = math.sin(t * 8) * 2 + anim.noise(t * 2.5, 6) * 3
     c.drawPath(oval(0, 6, 420, 30), fill("black", 0.6, blur=14))
     # tyres
@@ -318,6 +326,7 @@ def road_sign(c, x, y, lines, w=420, h=230, col="#1f6b43", a=1.0, glow_a=0.0, po
 
 def police_car_side(c, x, y, t, s=1.0, lights=1.0, flip=1):
     c.save(); c.translate(x, y); c.scale(s * flip, s)
+    _veh(c, -412, -270, 412, 10, "police car")
     c.drawPath(oval(0, 4, 400, 24), fill("black", 0.55, blur=12))
     body = smooth_path([(-410, -55), (-400, -150), (-280, -162), (-170, -262), (120, -262), (220, -165), (390, -145), (412, -85), (400, -45), (-400, -45)], True, 0.22)
     shape(c, body, "#e9ecee", ow=6)
@@ -347,3 +356,20 @@ def siren_wash(c, t, a=0.3, rate=2.2):
     blue = 1 - red + 0.15
     c.drawRect(skia.Rect.MakeWH(W, H), fill("#ff2a3a", a * red * 0.5, blend=skia.BlendMode.kPlus))
     c.drawRect(skia.Rect.MakeWH(W, H), fill("#2a7bff", a * blue * 0.5, blend=skia.BlendMode.kPlus))
+
+
+# ---- checker: text drawn inside props (roof signs, cash bands, plates) is part of the world, not a label
+def _as_prop(fn):
+    import functools
+    from . import check
+
+    @functools.wraps(fn)
+    def wrapped(*a, **k):
+        with check.layer("prop"):
+            return fn(*a, **k)
+    return wrapped
+
+
+for _n in ("city_strip", "draw_city", "cash_brick", "duffel", "wheel", "cab_side", "cab_rear", "cab_top", "pine", "pole",
+           "road_sign", "police_car_side", "siren_wash"):
+    globals()[_n] = _as_prop(globals()[_n])

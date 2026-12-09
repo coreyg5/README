@@ -313,6 +313,12 @@ class Character:
         jx = anim.noise(p["t"] * 40, p["seed"] + 11) * shake * 6
         c.translate(p["x"] + jx, p["y"] + p["bob"] * p["s"])
         c.scale(sx, p["s"])
+        from . import check
+        if check.active():
+            nm = self.st.get("name", "char")
+            check.add(c, "char", -150, HEAD_Y - HEAD_R - 110, 150, 10, nm)
+            hx, hy = p["head_dx"], HEAD_Y + p["head_dy"]
+            check.add(c, "head", hx - HEAD_R, hy - HEAD_R, hx + HEAD_R, hy + HEAD_R, nm + " head")
         # lighting layer (ambient tint / key light applied atop the whole character)
         layer = p.get("ambient") or p.get("key")
         if layer:
