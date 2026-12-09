@@ -3,3 +3,4 @@ __pycache__/
 build/**/*.wav
 build/**/*.parts/
 build/**/*_1080x1920.mp4
+build/five_dollar/gm/
