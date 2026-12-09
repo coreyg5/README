@@ -23,6 +23,8 @@ from . import sets
 HERE = os.path.dirname(os.path.abspath(__file__))
 TIMING = os.path.join(ROOT, "build", "five_dollar", "timing.json")
 END_HOLD = 1.7
+# FD_GM=1: base plate for the givemotion layer (it draws captions, map pins and routes instead).
+GM = os.environ.get("FD_GM") == "1"
 
 COAT_HOOK = (650, 975)
 POCKET = (COAT_HOOK[0] + 52, COAT_HOOK[1] + 270)
@@ -610,12 +612,14 @@ def build():
         c.drawPicture(sets.map_plate_pic())
         labels = [("HOME", "#e0413d"), ("COFFEE", "#3c8a43"), ("BAGELS", "#f39a3d"), ("BUS", "#2fb3a6")]
         for i, (pt, (lab, col)) in enumerate(zip(route, labels)):
+            if GM:
+                break
             sets.map_pin(c, pt[0], pt[1], lab, col, k=out_back(prog(t, a15 + i * 0.1, a15 + i * 0.1 + 0.35)))
         ur = prog(t, r_t0, r_t1)
-        if ur > 0:
+        if ur > 0 and not GM:
             c.drawPath(path_upto(ur), stroke("#e0413d", 12, dash=[24, 16]))
         up = prog(t, p_t0, p_t1)
-        if up > 0:
+        if up > 0 and not GM:
             c.drawPath(path_upto(up), stroke(PB["mustard"], 16))
         for j in range(1, 4):
             arr_r = r_t0 + (r_t1 - r_t0) * j / 3
@@ -729,13 +733,16 @@ def build():
     chunks = bright.caption_chunks(T.lines)
 
     def overlay(c, t):
-        bright.captions(c, t, chunks)
-        bright.fiction_tag(c)
+        if not GM:
+            bright.captions(c, t, chunks)
 
     def post(c, t):
         bright.soft_vignette(c, 0.2)
 
     story = Story(shots, overlay=overlay, post=post, duration=END)
+    story.gm = dict(cam=cam15, a15=a15, t_with=t_with, zoom_in=0.25, whip_out=0.2, route=route,
+                    labels=[("HOME", "#e0413d"), ("COFFEE", "#3c8a43"), ("BAGELS", "#f39a3d"), ("BUS", "#2fb3a6")],
+                    rita=(r_t0, r_t1), pell=(p_t0, p_t1), timing=T)
     story.audio_plan = dict(
         ambience=[(0, a18, "room", 0), (a4, b4, "street", -6), (a18, END, "street", 0)],
         music=[(0, 0.3), (a4, 0.45), (a6, 0.4), (a8, 0.55), (a10, 0.65), (t_its - 0.05, 0.65), (a13, 0.85), (a15, 0.9),
